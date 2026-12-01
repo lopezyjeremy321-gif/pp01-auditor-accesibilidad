@@ -6,3 +6,5 @@ site/.vercel/
 .env
 .env.*
 .vercel/
+.vercel
+.env*

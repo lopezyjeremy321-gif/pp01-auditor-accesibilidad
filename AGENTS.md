@@ -15,7 +15,7 @@ Python: `D:\ClaudeBrain\Videos\Hacer Dinero Digital\proyectos\jeiperd-core\.venv
 | Informe | `python -m auditor.cli report salida/a.json --out salida/informe --name "Cliente"` |
 | Comparar (monitoreo) | `python -m auditor.cli compare vieja.json nueva.json` (código 1 = regresión) |
 | Prospección | `python -m auditor.cli prospect urls.txt --lang es --out salida/prospectos` |
-| Desplegar | `cd site; vercel deploy --prod --yes` (el enlace `.vercel` vive dentro de `site/`) |
+| Desplegar | `git push` a `main`: Vercel (proyecto `pp01-wcag-auditor`, Root Directory `site`) despliega solo desde GitHub `lopezyjeremy321-gif/pp01-auditor-accesibilidad` |
 
 Rango de puertos de este proyecto: 4310–4319.
 
