@@ -1,0 +1,282 @@
+[
+  {
+    "id": "F01",
+    "page": "index",
+    "wcag": "3.1.1",
+    "rule": "html-has-lang",
+    "description": "Page has no lang attribute"
+  },
+  {
+    "id": "F02",
+    "page": "index",
+    "wcag": "1.1.1",
+    "rule": "image-alt",
+    "description": "Logo image has no alt text"
+  },
+  {
+    "id": "F03",
+    "page": "index",
+    "wcag": "4.1.2",
+    "rule": "button-name",
+    "description": "Icon-only cart button has no accessible name"
+  },
+  {
+    "id": "F04",
+    "page": "index",
+    "wcag": "1.4.3",
+    "rule": "color-contrast",
+    "description": "Hero subtitle has low contrast"
+  },
+  {
+    "id": "F05",
+    "page": "index",
+    "wcag": "2.2.2",
+    "rule": "jp-carousel-pause",
+    "description": "Carousel auto-rotates with no way to pause"
+  },
+  {
+    "id": "F06",
+    "page": "index",
+    "wcag": "1.1.1",
+    "rule": "image-alt",
+    "description": "Carousel slide image has no alt text"
+  },
+  {
+    "id": "F07",
+    "page": "index",
+    "wcag": "2.4.3",
+    "rule": "jp-modal-focus",
+    "description": "Newsletter modal does not move or keep focus"
+  },
+  {
+    "id": "F08",
+    "page": "index",
+    "wcag": "4.1.2",
+    "rule": "button-name",
+    "description": "Modal close button is an unlabeled icon"
+  },
+  {
+    "id": "F09",
+    "page": "index",
+    "wcag": "4.1.2",
+    "rule": "label",
+    "description": "Newsletter email field has no label"
+  },
+  {
+    "id": "F10",
+    "page": "index",
+    "wcag": "2.4.4",
+    "rule": "link-name",
+    "description": "Social icon links have no accessible name"
+  },
+  {
+    "id": "F11",
+    "page": "index",
+    "wcag": "1.3.1",
+    "rule": "region",
+    "description": "Content sits outside any landmark"
+  },
+  {
+    "id": "F12",
+    "page": "index",
+    "wcag": "2.4.7",
+    "rule": "jp-focus-visible",
+    "description": "Focus outline removed site-wide"
+  },
+  {
+    "id": "F13",
+    "page": "index",
+    "wcag": "2.4.3",
+    "rule": "tabindex",
+    "description": "Positive tabindex breaks the tab order"
+  },
+  {
+    "id": "F14",
+    "page": "index",
+    "wcag": "3.1.2",
+    "rule": "jp-lang-parts",
+    "description": "Spanish paragraph not marked with lang=es"
+  },
+  {
+    "id": "F15",
+    "page": "index",
+    "wcag": "1.3.1",
+    "rule": "heading-order",
+    "description": "Heading levels skip from h1 to h4"
+  },
+  {
+    "id": "F16",
+    "page": "index",
+    "wcag": "1.3.1",
+    "rule": "aria-required-children",
+    "description": "role=menu contains plain links"
+  },
+  {
+    "id": "F17",
+    "page": "index",
+    "wcag": "2.5.8",
+    "rule": "target-size",
+    "description": "Social icons are 14 px targets packed together"
+  },
+  {
+    "id": "F18",
+    "page": "index",
+    "wcag": "1.3.1",
+    "rule": "empty-heading",
+    "description": "Empty heading used as a spacer"
+  },
+  {
+    "id": "F19",
+    "page": "productos",
+    "wcag": "4.1.2",
+    "rule": "label",
+    "description": "Filter checkboxes have no labels"
+  },
+  {
+    "id": "F20",
+    "page": "productos",
+    "wcag": "4.1.2",
+    "rule": "select-name",
+    "description": "Sort select has no label"
+  },
+  {
+    "id": "F21",
+    "page": "productos",
+    "wcag": "1.1.1",
+    "rule": "image-alt",
+    "description": "Product card images have no alt text"
+  },
+  {
+    "id": "F22",
+    "page": "productos",
+    "wcag": "1.4.3",
+    "rule": "color-contrast",
+    "description": "Prices have low contrast"
+  },
+  {
+    "id": "F23",
+    "page": "productos",
+    "wcag": "1.3.1",
+    "rule": "jp-table-headers",
+    "description": "Size table has no header cells"
+  },
+  {
+    "id": "F24",
+    "page": "productos",
+    "wcag": "2.1.1",
+    "rule": "jp-keyboard",
+    "description": "'Add' controls are clickable divs, not reachable by keyboard"
+  },
+  {
+    "id": "F25",
+    "page": "productos",
+    "wcag": "1.3.1",
+    "rule": "list",
+    "description": "List contains div children"
+  },
+  {
+    "id": "F26",
+    "page": "productos",
+    "wcag": "4.1.2",
+    "rule": "aria-hidden-focus",
+    "description": "Focusable link inside aria-hidden region"
+  },
+  {
+    "id": "F27",
+    "page": "producto",
+    "wcag": "4.1.2",
+    "rule": "button-name",
+    "description": "Gallery thumbnail buttons have no names"
+  },
+  {
+    "id": "F28",
+    "page": "producto",
+    "wcag": "1.2.2",
+    "rule": "jp-video-captions",
+    "description": "Product video has no captions"
+  },
+  {
+    "id": "F29",
+    "page": "producto",
+    "wcag": "2.5.7",
+    "rule": "jp-drag-alternative",
+    "description": "Quantity can only be set by dragging"
+  },
+  {
+    "id": "F30",
+    "page": "producto",
+    "wcag": "4.1.2",
+    "rule": "aria-valid-attr-value",
+    "description": "aria-pressed has an invalid value"
+  },
+  {
+    "id": "F31",
+    "page": "producto",
+    "wcag": "4.1.2",
+    "rule": "frame-title",
+    "description": "Size-guide iframe has no title"
+  },
+  {
+    "id": "F32",
+    "page": "producto",
+    "wcag": "1.4.4",
+    "rule": "meta-viewport",
+    "description": "Viewport blocks zoom (user-scalable=no)"
+  },
+  {
+    "id": "F33",
+    "page": "producto",
+    "wcag": "1.4.3",
+    "rule": "color-contrast",
+    "description": "Description text has low contrast"
+  },
+  {
+    "id": "F34",
+    "page": "checkout",
+    "wcag": "4.1.2",
+    "rule": "label",
+    "description": "Checkout fields have no labels"
+  },
+  {
+    "id": "F35",
+    "page": "checkout",
+    "wcag": "3.3.1",
+    "rule": "jp-form-errors",
+    "description": "Error messages are not tied to their fields"
+  },
+  {
+    "id": "F36",
+    "page": "checkout",
+    "wcag": "3.3.8",
+    "rule": "jp-cognitive-auth",
+    "description": "Puzzle CAPTCHA required to place the order"
+  },
+  {
+    "id": "F37",
+    "page": "checkout",
+    "wcag": "1.3.5",
+    "rule": "autocomplete-valid",
+    "description": "Invalid autocomplete value"
+  },
+  {
+    "id": "F38",
+    "page": "checkout",
+    "wcag": "2.4.2",
+    "rule": "document-title",
+    "description": "Page has no title"
+  },
+  {
+    "id": "F39",
+    "page": "checkout",
+    "wcag": "1.3.1",
+    "rule": "jp-radio-group",
+    "description": "Shipping radios have no group label"
+  },
+  {
+    "id": "F40",
+    "page": "checkout",
+    "wcag": "1.4.3",
+    "rule": "color-contrast",
+    "description": "'Place order' button has low contrast"
+  }
+]

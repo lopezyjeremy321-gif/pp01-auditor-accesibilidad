@@ -1,0 +1,50 @@
+{
+  "seeded_total": 40,
+  "seeded_detected": 40,
+  "detection_rate": 1.0,
+  "missed": [],
+  "before": {
+    "rules": 33,
+    "instances": 193
+  },
+  "after": {
+    "rules": 0,
+    "instances": 0,
+    "remaining": []
+  },
+  "keyboard_purchase_after": {
+    "passed": true,
+    "steps": {
+      "focus_add": true,
+      "status_announced": true,
+      "focus_checkout_link": true,
+      "field_name": true,
+      "field_email": true,
+      "field_address": true,
+      "field_city": true,
+      "focus_shipping": true,
+      "focus_submit": true,
+      "order_confirmed": true
+    }
+  },
+  "keyboard_purchase_before": {
+    "passed": false,
+    "steps": {
+      "focus_add": true,
+      "status_announced": true,
+      "focus_checkout_link": true,
+      "field_name": true,
+      "field_email": true,
+      "field_address": true,
+      "field_city": true,
+      "focus_shipping": true,
+      "focus_submit": true,
+      "order_confirmed": false
+    }
+  },
+  "acceptance": {
+    "detection_ge_80": true,
+    "after_zero_findings": true,
+    "keyboard_purchase": true
+  }
+}

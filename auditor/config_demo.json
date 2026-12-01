@@ -1,0 +1,11 @@
+[
+  {"name": "index", "path": "index.html", "states": [
+    {"name": "menu-open", "click": "[data-menu-trigger], button[aria-controls='shop-menu']"},
+    {"name": "modal-open", "click": "[data-open-modal]", "modal": true}
+  ]},
+  {"name": "productos", "path": "productos.html"},
+  {"name": "producto", "path": "producto.html"},
+  {"name": "checkout", "path": "checkout.html", "states": [
+    {"name": "form-errors", "submit": "#checkout"}
+  ]}
+]

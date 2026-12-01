@@ -1,0 +1,27 @@
+{
+ "base_url": "http://127.0.0.1:4310/despues/",
+ "started": "2026-12-01T16:40:04+00:00",
+ "engine": "axe-core 4.14 + jp checks",
+ "pages": [
+  {
+   "name": "index",
+   "url": "http://127.0.0.1:4310/despues/index.html",
+   "findings": []
+  },
+  {
+   "name": "productos",
+   "url": "http://127.0.0.1:4310/despues/productos.html",
+   "findings": []
+  },
+  {
+   "name": "producto",
+   "url": "http://127.0.0.1:4310/despues/producto.html",
+   "findings": []
+  },
+  {
+   "name": "checkout",
+   "url": "http://127.0.0.1:4310/despues/checkout.html",
+   "findings": []
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+/* Versión "antes": errores sembrados A PROPÓSITO para la demo. No copiar. */
+*:focus, *:focus-visible { outline: none !important; }            /* F12: foco invisible */
+.low { color: var(--faint) !important; }                            /* F04 F22 F33: bajo contraste */
+.low-btn { background: var(--mango-300) !important; color: var(--crema-0) !important; border-color: var(--mango-300) !important; } /* F40 */
+.tiny a { width: 14px !important; height: 14px !important; min-height: 0 !important; padding: 0 !important; border: 0 !important; } /* F17 */
+.tiny { gap: 2px !important; }
+.tiny svg { width: 14px; height: 14px; }
+.fake-btn { cursor: pointer; background: var(--fg); color: var(--bg); padding: .7rem 1rem; border-radius: 999px; text-align: center; font-weight: 700; } /* F24 */
+.drag { position: relative; height: 44px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); cursor: grab; touch-action: none; } /* F29 */
+.drag .knob { position: absolute; top: 4px; left: 4px; width: 36px; height: 36px; border-radius: 999px; background: var(--fg); }
+.puzzle { display: flex; align-items: center; gap: 1rem; border: 1px dashed var(--border-strong); border-radius: 12px; padding: 1rem; margin-bottom: 1rem; }
+.puzzle .piece { width: 48px; height: 48px; background: var(--accent-bg); border-radius: 8px; cursor: grab; }
+.puzzle .hole { width: 48px; height: 48px; border: 2px dashed var(--fg); border-radius: 8px; margin-left: auto; }
+.modal-fake { position: fixed; inset: 0; background: rgb(0 0 0 / .45); display: grid; place-items: center; z-index: 20; }
+.modal-fake[hidden] { display: none; }
+.modal-fake .box { background: var(--surface); padding: 1.5rem; border-radius: 20px; max-width: 420px; width: calc(100% - 2rem); }
+.err-red { color: var(--error); font-size: .85rem; }

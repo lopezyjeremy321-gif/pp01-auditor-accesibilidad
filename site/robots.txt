@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /antes/
+Disallow: /despues/
+
+Sitemap: https://pp01-wcag-auditor.vercel.app/sitemap.xml

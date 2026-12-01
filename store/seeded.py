@@ -1,0 +1,48 @@
+"""Lista oficial de las 40 barreras sembradas en la versión "antes" de la tienda demo.
+Cada una marca su elemento con data-seed="Fnn" para medir la detección del motor."""
+
+SEEDED = [
+    # id, página, criterio WCAG, regla que debería dispararse, descripción
+    ("F01", "index", "3.1.1", "html-has-lang", "Page has no lang attribute"),
+    ("F02", "index", "1.1.1", "image-alt", "Logo image has no alt text"),
+    ("F03", "index", "4.1.2", "button-name", "Icon-only cart button has no accessible name"),
+    ("F04", "index", "1.4.3", "color-contrast", "Hero subtitle has low contrast"),
+    ("F05", "index", "2.2.2", "jp-carousel-pause", "Carousel auto-rotates with no way to pause"),
+    ("F06", "index", "1.1.1", "image-alt", "Carousel slide image has no alt text"),
+    ("F07", "index", "2.4.3", "jp-modal-focus", "Newsletter modal does not move or keep focus"),
+    ("F08", "index", "4.1.2", "button-name", "Modal close button is an unlabeled icon"),
+    ("F09", "index", "4.1.2", "label", "Newsletter email field has no label"),
+    ("F10", "index", "2.4.4", "link-name", "Social icon links have no accessible name"),
+    ("F11", "index", "1.3.1", "region", "Content sits outside any landmark"),
+    ("F12", "index", "2.4.7", "jp-focus-visible", "Focus outline removed site-wide"),
+    ("F13", "index", "2.4.3", "tabindex", "Positive tabindex breaks the tab order"),
+    ("F14", "index", "3.1.2", "jp-lang-parts", "Spanish paragraph not marked with lang=es"),
+    ("F15", "index", "1.3.1", "heading-order", "Heading levels skip from h1 to h4"),
+    ("F16", "index", "1.3.1", "aria-required-children", "role=menu contains plain links"),
+    ("F17", "index", "2.5.8", "target-size", "Social icons are 14 px targets packed together"),
+    ("F18", "index", "1.3.1", "empty-heading", "Empty heading used as a spacer"),
+    ("F19", "productos", "4.1.2", "label", "Filter checkboxes have no labels"),
+    ("F20", "productos", "4.1.2", "select-name", "Sort select has no label"),
+    ("F21", "productos", "1.1.1", "image-alt", "Product card images have no alt text"),
+    ("F22", "productos", "1.4.3", "color-contrast", "Prices have low contrast"),
+    ("F23", "productos", "1.3.1", "jp-table-headers", "Size table has no header cells"),
+    ("F24", "productos", "2.1.1", "jp-keyboard", "'Add' controls are clickable divs, not reachable by keyboard"),
+    ("F25", "productos", "1.3.1", "list", "List contains div children"),
+    ("F26", "productos", "4.1.2", "aria-hidden-focus", "Focusable link inside aria-hidden region"),
+    ("F27", "producto", "4.1.2", "button-name", "Gallery thumbnail buttons have no names"),
+    ("F28", "producto", "1.2.2", "jp-video-captions", "Product video has no captions"),
+    ("F29", "producto", "2.5.7", "jp-drag-alternative", "Quantity can only be set by dragging"),
+    ("F30", "producto", "4.1.2", "aria-valid-attr-value", "aria-pressed has an invalid value"),
+    ("F31", "producto", "4.1.2", "frame-title", "Size-guide iframe has no title"),
+    ("F32", "producto", "1.4.4", "meta-viewport", "Viewport blocks zoom (user-scalable=no)"),
+    ("F33", "producto", "1.4.3", "color-contrast", "Description text has low contrast"),
+    ("F34", "checkout", "4.1.2", "label", "Checkout fields have no labels"),
+    ("F35", "checkout", "3.3.1", "jp-form-errors", "Error messages are not tied to their fields"),
+    ("F36", "checkout", "3.3.8", "jp-cognitive-auth", "Puzzle CAPTCHA required to place the order"),
+    ("F37", "checkout", "1.3.5", "autocomplete-valid", "Invalid autocomplete value"),
+    ("F38", "checkout", "2.4.2", "document-title", "Page has no title"),
+    ("F39", "checkout", "1.3.1", "jp-radio-group", "Shipping radios have no group label"),
+    ("F40", "checkout", "1.4.3", "color-contrast", "'Place order' button has low contrast"),
+]
+
+assert len(SEEDED) == 40 and len({s[0] for s in SEEDED}) == 40

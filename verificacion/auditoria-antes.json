@@ -1,0 +1,2613 @@
+{
+ "base_url": "http://127.0.0.1:4310/antes/",
+ "started": "2026-12-01T16:38:54+00:00",
+ "engine": "axe-core 4.14 + jp checks",
+ "pages": [
+  {
+   "name": "index",
+   "url": "http://127.0.0.1:4310/antes/index.html",
+   "findings": [
+    {
+     "rule": "button-name",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "4.1.2"
+     ],
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".cart-link",
+       "html": "<button class=\"pill-btn cart-link\" data-go=\"checkout.html\" data-seed=\"F03\">",
+       "seeds": [
+        "F03",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "#nl-close",
+       "html": "<button class=\"icon-btn\" id=\"nl-close\" data-seed=\"F08\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 6l12 12M18 6L6 18\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path></svg></button>",
+       "seeds": [
+        "F08",
+        "F07",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "modal-open"
+      }
+     ],
+     "screenshot": "img/index-button-name.png"
+    },
+    {
+     "rule": "color-contrast",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "1.4.3"
+     ],
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "nodes": [
+      {
+       "target": "p[data-seed=\"F04\"]",
+       "html": "<p class=\"low\" data-seed=\"F04\">Pottery, textiles and jewelry made by hand in the Dominican Republic. Shipped to the US and Spain.</p>",
+       "seeds": [
+        "F04",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".card:nth-child(1) > .price.low",
+       "html": "<p class=\"price low\">$48</p>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".card:nth-child(2) > .price.low",
+       "html": "<p class=\"price low\">$36</p>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".card:nth-child(3) > .price.low",
+       "html": "<p class=\"price low\">$89</p>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/index-color-contrast.png"
+    },
+    {
+     "rule": "empty-heading",
+     "source": "axe",
+     "impact": "minor",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "Headings should not be empty",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+     "nodes": [
+      {
+       "target": "h2",
+       "html": "<h2 data-seed=\"F18\"></h2>",
+       "seeds": [
+        "F18",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/index-empty-heading.png"
+    },
+    {
+     "rule": "heading-order",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "Heading levels should only increase by one",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+     "nodes": [
+      {
+       "target": "h4[data-seed=\"F15\"]",
+       "html": "<h4 data-seed=\"F15\">Featured this week</h4>",
+       "seeds": [
+        "F15",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/index-heading-order.png"
+    },
+    {
+     "rule": "html-has-lang",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "3.1.1"
+     ],
+     "help": "<html> element must have a lang attribute",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html data-seed=\"F01 F11 F12\">",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/index-html-has-lang.png"
+    },
+    {
+     "rule": "image-alt",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "1.1.1"
+     ],
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "nodes": [
+      {
+       "target": "img[src$=\"logo.svg\"]",
+       "html": "<img src=\"img/logo.svg\" width=\"44\" height=\"44\" data-seed=\"F02\">",
+       "seeds": [
+        "F02",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "img[src$=\"jarron.svg\"][data-seed=\"F06\"]",
+       "html": "<img src=\"img/jarron.svg\" data-seed=\"F06\">",
+       "seeds": [
+        "F06",
+        "F05",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "img[src$=\"jarron.svg\"][width=\"160\"][height=\"160\"]",
+       "html": "<img src=\"img/jarron.svg\" width=\"160\" height=\"160\">",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "img[src$=\"sombrero.svg\"][width=\"160\"][height=\"160\"]",
+       "html": "<img src=\"img/sombrero.svg\" width=\"160\" height=\"160\">",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "img[src$=\"hamaca.svg\"][width=\"160\"][height=\"160\"]",
+       "html": "<img src=\"img/hamaca.svg\" width=\"160\" height=\"160\">",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/index-image-alt.png"
+    },
+    {
+     "rule": "landmark-one-main",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "Document should have one main landmark",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html data-seed=\"F01 F11 F12\">",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/index-landmark-one-main.png"
+    },
+    {
+     "rule": "link-name",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "2.4.4",
+      "4.1.2"
+     ],
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "nodes": [
+      {
+       "target": "li:nth-child(1) > a[href=\"#\"][data-seed=\"F10 F17\"]",
+       "html": "<a href=\"#\" data-seed=\"F10 F17\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg></a>",
+       "seeds": [
+        "F10",
+        "F17",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(2) > a[href=\"#\"][data-seed=\"F10 F17\"]",
+       "html": "<a href=\"#\" data-seed=\"F10 F17\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z\" fill=\"currentColor\"></path></svg></a>",
+       "seeds": [
+        "F10",
+        "F17",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(3) > a[href=\"#\"][data-seed=\"F10 F17\"]",
+       "html": "<a href=\"#\" data-seed=\"F10 F17\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 20l1.3-4A8 8 0 1 1 8 19z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path></svg></a>",
+       "seeds": [
+        "F10",
+        "F17",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/index-link-name.png"
+    },
+    {
+     "rule": "region",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "All page content should be contained by landmarks",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".demo-bar",
+       "html": "<div class=\"demo-bar\">Demo store · BEFORE: this version contains 40 accessibility barriers on purpose. <a href=\"../despues/\">See the fixed version</a> · <a href=\"../\">Case study</a></div>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".logo",
+       "html": "<a class=\"logo\" href=\"index.html\"><img src=\"img/logo.svg\" width=\"44\" height=\"44\" data-seed=\"F02\"><span>Casa Tamarindo</span></a>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "div[data-menu-trigger=\"shop-menu\"]",
+       "html": "<div class=\"pill-btn\" data-menu-trigger=\"shop-menu\">Shop ▾</div>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "a[href$=\"producto.html\"]",
+       "html": "<a class=\"pill-btn\" href=\"producto.html\">Best seller</a>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".cart-count",
+       "html": "<span class=\"cart-count\">0</span>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "h1",
+       "html": "<h1>Handmade in the Dominican Republic</h1>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "p[data-seed=\"F04\"]",
+       "html": "<p class=\"low\" data-seed=\"F04\">Pottery, textiles and jewelry made by hand in the Dominican Republic. Shipped to the US and Spain.</p>",
+       "seeds": [
+        "F04",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".slide:nth-child(1)",
+       "html": "<div class=\"slide\"><img src=\"img/jarron.svg\" data-seed=\"F06\"><span class=\"cap\">Moca clay vase</span></div>",
+       "seeds": [
+        "F05",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".block:nth-child(3)",
+       "html": "<div class=\"block\">",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".block:nth-child(4)",
+       "html": "<div class=\"block\">",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".site-foot > p",
+       "html": "<p>© 2026 Casa Tamarindo (fictional demo). Built by Jeremy López.</p>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".has-sub",
+       "html": "<div class=\"has-sub\">",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "menu-open"
+      },
+      {
+       "target": "b",
+       "html": "<b>10% off your first order</b>",
+       "seeds": [
+        "F07",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "modal-open"
+      },
+      {
+       "target": ".box > div:nth-child(2)",
+       "html": "<div>Email</div>",
+       "seeds": [
+        "F07",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "modal-open"
+      },
+      {
+       "target": "input",
+       "html": "<input type=\"email\" data-seed=\"F09\">",
+       "seeds": [
+        "F09",
+        "F07",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "modal-open"
+      }
+     ],
+     "screenshot": "img/index-region.png"
+    },
+    {
+     "rule": "tabindex",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "2.4.3 (best practice)"
+     ],
+     "help": "Elements should not have tabindex greater than zero",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".accent",
+       "html": "<button class=\"btn accent\" data-open-modal=\"\" tabindex=\"3\" data-seed=\"F13\">Get 10% off</button>",
+       "seeds": [
+        "F13",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/index-tabindex.png"
+    },
+    {
+     "rule": "target-size",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "2.5.8"
+     ],
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "nodes": [
+      {
+       "target": "li:nth-child(1) > a[href=\"#\"][data-seed=\"F10 F17\"]",
+       "html": "<a href=\"#\" data-seed=\"F10 F17\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg></a>",
+       "seeds": [
+        "F10",
+        "F17",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(2) > a[href=\"#\"][data-seed=\"F10 F17\"]",
+       "html": "<a href=\"#\" data-seed=\"F10 F17\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z\" fill=\"currentColor\"></path></svg></a>",
+       "seeds": [
+        "F10",
+        "F17",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(3) > a[href=\"#\"][data-seed=\"F10 F17\"]",
+       "html": "<a href=\"#\" data-seed=\"F10 F17\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 20l1.3-4A8 8 0 1 1 8 19z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path></svg></a>",
+       "seeds": [
+        "F10",
+        "F17",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/index-target-size.png"
+    },
+    {
+     "rule": "jp-lang-parts",
+     "source": "custom",
+     "impact": "moderate",
+     "wcag": [
+      "3.1.2"
+     ],
+     "help": "Passage in another language is not marked",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(3) > div:nth-of-type(3) > p:nth-of-type(2)",
+       "html": "<p class=\"note-es\" data-seed=\"F14\">Todas nuestras piezas se hacen a mano en talleres familiares de Moca y Higüey, con barro local y tintes naturales. Cada compra apoya directamente a las artesanas.</p>",
+       "seeds": [
+        "F14",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/index-jp-lang-parts.png"
+    },
+    {
+     "rule": "jp-keyboard",
+     "source": "custom",
+     "impact": "critical",
+     "wcag": [
+      "2.1.1"
+     ],
+     "help": "Clickable element cannot be reached with the keyboard",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(2) > div > div > div",
+       "html": "<div class=\"pill-btn\" data-menu-trigger=\"shop-menu\">Shop ▾</div>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "body > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2)",
+       "html": "<div class=\"fake-btn\" data-add=\"\" data-id=\"jarron\" data-name=\"Moca clay vase\" data-price=\"48\">Add</div>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "body > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2)",
+       "html": "<div class=\"fake-btn\" data-add=\"\" data-id=\"sombrero\" data-name=\"Cana palm hat\" data-price=\"36\">Add</div>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "body > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2)",
+       "html": "<div class=\"fake-btn\" data-add=\"\" data-id=\"hamaca\" data-name=\"Cotton hammock\" data-price=\"89\">Add</div>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/index-jp-keyboard.png"
+    },
+    {
+     "rule": "jp-carousel-pause",
+     "source": "custom",
+     "impact": "serious",
+     "wcag": [
+      "2.2.2"
+     ],
+     "help": "Moving content has no pause control",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+       "html": "<div class=\"carousel\" data-seed=\"F05\"><div class=\"slides\"><div class=\"slide\" hidden=\"\"><img src=\"img/jarron.svg\" data-seed=\"F06\"><span class=\"cap\">Moca clay vase</span></div><div class=\"slide\" hidden=\"\"><img src=\"img/sombrero.svg\" data-seed=\"F06\"><span class=\"cap\">Cana palm hat</span></div><div clas",
+       "seeds": [
+        "F05",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "timing"
+      }
+     ],
+     "screenshot": "img/index-jp-carousel-pause.png"
+    },
+    {
+     "rule": "jp-focus-visible",
+     "source": "custom",
+     "impact": "serious",
+     "wcag": [
+      "2.4.7"
+     ],
+     "help": "Keyboard focus is not visible",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(2) > button",
+       "html": "<button class=\"btn accent\" data-open-modal=\"\" tabindex=\"3\" data-seed=\"F13\">Get 10% off</button>",
+       "seeds": [
+        "F13",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(1) > a:nth-of-type(1)",
+       "html": "<a href=\"../despues/\">See the fixed version</a>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(1) > a:nth-of-type(2)",
+       "html": "<a href=\"../\">Case study</a>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > a",
+       "html": "<a class=\"logo\" href=\"index.html\"><img src=\"img/logo.svg\" width=\"44\" height=\"44\" data-seed=\"F02\"><span>Casa Tamarindo</span></a>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > div > a",
+       "html": "<a class=\"pill-btn\" href=\"producto.html\">Best seller</a>",
+       "seeds": [
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > div > button",
+       "html": "<button class=\"pill-btn cart-link\" data-go=\"checkout.html\" data-seed=\"F03\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 4h2l2.4 11h11l2-8H6.3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path><circle cx=\"9\" cy=\"19.5",
+       "seeds": [
+        "F03",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "keyboard"
+      }
+     ],
+     "screenshot": "img/index-jp-focus-visible.png"
+    },
+    {
+     "rule": "aria-required-children",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "1.3.1"
+     ],
+     "help": "Certain ARIA roles must contain particular children",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+     "nodes": [
+      {
+       "target": "#shop-menu",
+       "html": "<ul class=\"submenu\" id=\"shop-menu\" role=\"menu\" data-seed=\"F16\"><li><a href=\"productos.html\">All products</a></li><li><a href=\"productos.html#pottery\">Pottery</a></li><li><a href=\"productos.html#textiles\">Textiles</a></li></ul>",
+       "seeds": [
+        "F16",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "menu-open"
+      }
+     ],
+     "screenshot": "img/index-aria-required-children.png"
+    },
+    {
+     "rule": "listitem",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "1.3.1"
+     ],
+     "help": "<li> elements must be contained in a <ul> or <ol>",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+     "nodes": [
+      {
+       "target": "#shop-menu > li:nth-child(1)",
+       "html": "<li><a href=\"productos.html\">All products</a></li>",
+       "seeds": [
+        "F16",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "menu-open"
+      },
+      {
+       "target": "#shop-menu > li:nth-child(2)",
+       "html": "<li><a href=\"productos.html#pottery\">Pottery</a></li>",
+       "seeds": [
+        "F16",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "menu-open"
+      },
+      {
+       "target": "#shop-menu > li:nth-child(3)",
+       "html": "<li><a href=\"productos.html#textiles\">Textiles</a></li>",
+       "seeds": [
+        "F16",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "menu-open"
+      }
+     ],
+     "screenshot": "img/index-listitem.png"
+    },
+    {
+     "rule": "label",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "4.1.2"
+     ],
+     "help": "Form elements must have labels",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+     "nodes": [
+      {
+       "target": "input",
+       "html": "<input type=\"email\" data-seed=\"F09\">",
+       "seeds": [
+        "F09",
+        "F07",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "modal-open"
+      }
+     ],
+     "screenshot": "img/index-label.png"
+    },
+    {
+     "rule": "jp-modal-focus",
+     "source": "custom",
+     "impact": "serious",
+     "wcag": [
+      "2.4.3"
+     ],
+     "help": "Dialog does not manage keyboard focus",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "#newsletter",
+       "html": "<div class=\"modal-fake\" id=\"newsletter\" data-seed=\"F07\"><div class=\"box\"><div class=\"dialog-head\"><b>10% off your first order</b><button class=\"icon-btn\" id=\"nl-close\" data-seed=\"F08\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 6l12 12M18 6L6 18\" ",
+       "seeds": [
+        "F07",
+        "F01",
+        "F11",
+        "F12"
+       ],
+       "state": "modal-open"
+      }
+     ],
+     "screenshot": "img/index-jp-modal-focus.png"
+    }
+   ]
+  },
+  {
+   "name": "productos",
+   "url": "http://127.0.0.1:4310/antes/productos.html",
+   "findings": [
+    {
+     "rule": "aria-hidden-focus",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "4.1.2"
+     ],
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+     "nodes": [
+      {
+       "target": "div[data-seed=\"F26\"]",
+       "html": "<div aria-hidden=\"true\" data-seed=\"F26\"><p class=\"hint\">Free shipping over $120. <a href=\"#ship\">Shipping info</a></p></div>",
+       "seeds": [
+        "F26"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-aria-hidden-focus.png"
+    },
+    {
+     "rule": "button-name",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "4.1.2"
+     ],
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "nodes": [
+      {
+       "target": "button",
+       "html": "<button class=\"pill-btn cart-link\" data-go=\"checkout.html\">",
+       "seeds": [],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-button-name.png"
+    },
+    {
+     "rule": "color-contrast",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "1.4.3"
+     ],
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".card:nth-child(1) > .price.low[data-seed=\"F22\"]",
+       "html": "<p class=\"price low\" data-seed=\"F22\">$48</p>",
+       "seeds": [
+        "F22",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".card:nth-child(2) > .price.low[data-seed=\"F22\"]",
+       "html": "<p class=\"price low\" data-seed=\"F22\">$36</p>",
+       "seeds": [
+        "F22",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".card:nth-child(3) > .price.low[data-seed=\"F22\"]",
+       "html": "<p class=\"price low\" data-seed=\"F22\">$89</p>",
+       "seeds": [
+        "F22",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".card:nth-child(4) > .price.low[data-seed=\"F22\"]",
+       "html": "<p class=\"price low\" data-seed=\"F22\">$18</p>",
+       "seeds": [
+        "F22",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".card:nth-child(5) > .price.low[data-seed=\"F22\"]",
+       "html": "<p class=\"price low\" data-seed=\"F22\">$64</p>",
+       "seeds": [
+        "F22",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".card:nth-child(6) > .price.low[data-seed=\"F22\"]",
+       "html": "<p class=\"price low\" data-seed=\"F22\">$9</p>",
+       "seeds": [
+        "F22",
+        "F25"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-color-contrast.png"
+    },
+    {
+     "rule": "heading-order",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "Heading levels should only increase by one",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".card:nth-child(1) > h5",
+       "html": "<h5>Moca clay vase</h5>",
+       "seeds": [
+        "F25"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-heading-order.png"
+    },
+    {
+     "rule": "html-has-lang",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "3.1.1"
+     ],
+     "help": "<html> element must have a lang attribute",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "seeds": [],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-html-has-lang.png"
+    },
+    {
+     "rule": "image-alt",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "1.1.1"
+     ],
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "nodes": [
+      {
+       "target": "img[src$=\"logo.svg\"]",
+       "html": "<img src=\"img/logo.svg\" width=\"44\" height=\"44\">",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": "img[src$=\"jarron.svg\"]",
+       "html": "<img src=\"img/jarron.svg\" width=\"160\" height=\"160\" data-seed=\"F21\">",
+       "seeds": [
+        "F21",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "img[src$=\"sombrero.svg\"]",
+       "html": "<img src=\"img/sombrero.svg\" width=\"160\" height=\"160\" data-seed=\"F21\">",
+       "seeds": [
+        "F21",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "img[src$=\"hamaca.svg\"]",
+       "html": "<img src=\"img/hamaca.svg\" width=\"160\" height=\"160\" data-seed=\"F21\">",
+       "seeds": [
+        "F21",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "img[src$=\"taza.svg\"]",
+       "html": "<img src=\"img/taza.svg\" width=\"160\" height=\"160\" data-seed=\"F21\">",
+       "seeds": [
+        "F21",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "img[src$=\"larimar.svg\"]",
+       "html": "<img src=\"img/larimar.svg\" width=\"160\" height=\"160\" data-seed=\"F21\">",
+       "seeds": [
+        "F21",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "img[src$=\"cacao.svg\"]",
+       "html": "<img src=\"img/cacao.svg\" width=\"160\" height=\"160\" data-seed=\"F21\">",
+       "seeds": [
+        "F21",
+        "F25"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-image-alt.png"
+    },
+    {
+     "rule": "label",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "4.1.2"
+     ],
+     "help": "Form elements must have labels",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".check:nth-child(2) > input",
+       "html": "<input type=\"checkbox\" data-seed=\"F19\">",
+       "seeds": [
+        "F19"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".check:nth-child(3) > input",
+       "html": "<input type=\"checkbox\" data-seed=\"F19\">",
+       "seeds": [
+        "F19"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".check:nth-child(4) > input",
+       "html": "<input type=\"checkbox\" data-seed=\"F19\">",
+       "seeds": [
+        "F19"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".check:nth-child(5) > input",
+       "html": "<input type=\"checkbox\" data-seed=\"F19\">",
+       "seeds": [
+        "F19"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-label.png"
+    },
+    {
+     "rule": "landmark-one-main",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "Document should have one main landmark",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "seeds": [],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-landmark-one-main.png"
+    },
+    {
+     "rule": "link-name",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "2.4.4",
+      "4.1.2"
+     ],
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "nodes": [
+      {
+       "target": "li:nth-child(1) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg></a>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(2) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z\" fill=\"currentColor\"></path></svg></a>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(3) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 20l1.3-4A8 8 0 1 1 8 19z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path></svg></a>",
+       "seeds": [],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-link-name.png"
+    },
+    {
+     "rule": "list",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "1.3.1"
+     ],
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".grid",
+       "html": "<ul class=\"grid\" data-seed=\"F25\">",
+       "seeds": [
+        "F25"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-list.png"
+    },
+    {
+     "rule": "region",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "All page content should be contained by landmarks",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".demo-bar",
+       "html": "<div class=\"demo-bar\">Demo store · BEFORE: this version contains 40 accessibility barriers on purpose. <a href=\"../despues/\">See the fixed version</a> · <a href=\"../\">Case study</a></div>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": ".logo",
+       "html": "<a class=\"logo\" href=\"index.html\"><img src=\"img/logo.svg\" width=\"44\" height=\"44\"><span>Casa Tamarindo</span></a>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": "div[data-menu-trigger=\"shop-menu\"]",
+       "html": "<div class=\"pill-btn\" data-menu-trigger=\"shop-menu\">Shop ▾</div>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": "a[href$=\"producto.html\"]",
+       "html": "<a class=\"pill-btn\" href=\"producto.html\">Best seller</a>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": ".cart-count",
+       "html": "<span class=\"cart-count\">0</span>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": "h1",
+       "html": "<h1>All products</h1>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": ".layout > div:nth-child(1)",
+       "html": "<div>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": ".grid",
+       "html": "<ul class=\"grid\" data-seed=\"F25\">",
+       "seeds": [
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "section",
+       "html": "<section class=\"block\">",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": ".site-foot > p",
+       "html": "<p>© 2026 Casa Tamarindo (fictional demo). Built by Jeremy López.</p>",
+       "seeds": [],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-region.png"
+    },
+    {
+     "rule": "select-name",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "4.1.2"
+     ],
+     "help": "Select element must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+     "nodes": [
+      {
+       "target": "select",
+       "html": "<select data-seed=\"F20\"><option>Featured</option><option>Price: low to high</option><option>Price: high to low</option></select>",
+       "seeds": [
+        "F20"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-select-name.png"
+    },
+    {
+     "rule": "target-size",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "2.5.8"
+     ],
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "nodes": [
+      {
+       "target": "li:nth-child(1) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg></a>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(2) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z\" fill=\"currentColor\"></path></svg></a>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(3) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 20l1.3-4A8 8 0 1 1 8 19z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path></svg></a>",
+       "seeds": [],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-target-size.png"
+    },
+    {
+     "rule": "jp-table-headers",
+     "source": "custom",
+     "impact": "serious",
+     "wcag": [
+      "1.3.1"
+     ],
+     "help": "Data table has no header cells",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(3) > div > div:nth-of-type(2) > section > table",
+       "html": "<table data-seed=\"F23\"><tbody><tr><td><b>Size</b></td><td><b>Head circumference</b></td><td><b>Brim width</b></td></tr><tr><td>S</td><td>48 cm</td><td>52 cm</td></tr><tr><td>M</td><td>54 cm</td><td>56 cm</td></tr><tr><td>L</td><td>58 cm</td><td>60 cm</td></tr></tbody></table>",
+       "seeds": [
+        "F23"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-jp-table-headers.png"
+    },
+    {
+     "rule": "jp-keyboard",
+     "source": "custom",
+     "impact": "critical",
+     "wcag": [
+      "2.1.1"
+     ],
+     "help": "Clickable element cannot be reached with the keyboard",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(2) > div > div > div",
+       "html": "<div class=\"pill-btn\" data-menu-trigger=\"shop-menu\">Shop ▾</div>",
+       "seeds": [],
+       "state": "base"
+      },
+      {
+       "target": "body > div:nth-of-type(3) > div > div:nth-of-type(2) > ul > div:nth-of-type(1) > div:nth-of-type(2)",
+       "html": "<div class=\"fake-btn\" data-add=\"\" data-id=\"jarron\" data-name=\"Moca clay vase\" data-price=\"48\" data-seed=\"F24\">Add</div>",
+       "seeds": [
+        "F24",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "body > div:nth-of-type(3) > div > div:nth-of-type(2) > ul > div:nth-of-type(2) > div:nth-of-type(2)",
+       "html": "<div class=\"fake-btn\" data-add=\"\" data-id=\"sombrero\" data-name=\"Cana palm hat\" data-price=\"36\" data-seed=\"F24\">Add</div>",
+       "seeds": [
+        "F24",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "body > div:nth-of-type(3) > div > div:nth-of-type(2) > ul > div:nth-of-type(3) > div:nth-of-type(2)",
+       "html": "<div class=\"fake-btn\" data-add=\"\" data-id=\"hamaca\" data-name=\"Cotton hammock\" data-price=\"89\" data-seed=\"F24\">Add</div>",
+       "seeds": [
+        "F24",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "body > div:nth-of-type(3) > div > div:nth-of-type(2) > ul > div:nth-of-type(4) > div:nth-of-type(2)",
+       "html": "<div class=\"fake-btn\" data-add=\"\" data-id=\"taza\" data-name=\"Barahona coffee mug\" data-price=\"18\" data-seed=\"F24\">Add</div>",
+       "seeds": [
+        "F24",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "body > div:nth-of-type(3) > div > div:nth-of-type(2) > ul > div:nth-of-type(5) > div:nth-of-type(2)",
+       "html": "<div class=\"fake-btn\" data-add=\"\" data-id=\"larimar\" data-name=\"Larimar pendant\" data-price=\"64\" data-seed=\"F24\">Add</div>",
+       "seeds": [
+        "F24",
+        "F25"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "body > div:nth-of-type(3) > div > div:nth-of-type(2) > ul > div:nth-of-type(6) > div:nth-of-type(2)",
+       "html": "<div class=\"fake-btn\" data-add=\"\" data-id=\"cacao\" data-name=\"Cacao bar 70%\" data-price=\"9\" data-seed=\"F24\">Add</div>",
+       "seeds": [
+        "F24",
+        "F25"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/productos-jp-keyboard.png"
+    },
+    {
+     "rule": "jp-focus-visible",
+     "source": "custom",
+     "impact": "serious",
+     "wcag": [
+      "2.4.7"
+     ],
+     "help": "Keyboard focus is not visible",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(1) > a:nth-of-type(1)",
+       "html": "<a href=\"../despues/\">See the fixed version</a>",
+       "seeds": [],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(1) > a:nth-of-type(2)",
+       "html": "<a href=\"../\">Case study</a>",
+       "seeds": [],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > a",
+       "html": "<a class=\"logo\" href=\"index.html\"><img src=\"img/logo.svg\" width=\"44\" height=\"44\"><span>Casa Tamarindo</span></a>",
+       "seeds": [],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > div > a",
+       "html": "<a class=\"pill-btn\" href=\"producto.html\">Best seller</a>",
+       "seeds": [],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > div > button",
+       "html": "<button class=\"pill-btn cart-link\" data-go=\"checkout.html\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 4h2l2.4 11h11l2-8H6.3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path><circle cx=\"9\" cy=\"19.5\" r=\"1.6\" fill=\"",
+       "seeds": [],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > input",
+       "html": "<input type=\"checkbox\" data-seed=\"F19\">",
+       "seeds": [
+        "F19"
+       ],
+       "state": "keyboard"
+      }
+     ],
+     "screenshot": "img/productos-jp-focus-visible.png"
+    }
+   ]
+  },
+  {
+   "name": "producto",
+   "url": "http://127.0.0.1:4310/antes/producto.html",
+   "findings": [
+    {
+     "rule": "aria-valid-attr-value",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "4.1.2"
+     ],
+     "help": "ARIA attributes must conform to valid values",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axeAPI",
+     "nodes": [
+      {
+       "target": "button[data-src$=\"jarron.svg\"]",
+       "html": "<button data-src=\"img/jarron.svg\" aria-pressed=\"yes\" data-seed=\"F27 F30\"><img src=\"img/jarron.svg\" alt=\"\"></button>",
+       "seeds": [
+        "F27",
+        "F30",
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-aria-valid-attr-value.png"
+    },
+    {
+     "rule": "button-name",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "4.1.2"
+     ],
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".cart-link",
+       "html": "<button class=\"pill-btn cart-link\" data-go=\"checkout.html\">",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "button[data-src$=\"jarron.svg\"]",
+       "html": "<button data-src=\"img/jarron.svg\" aria-pressed=\"yes\" data-seed=\"F27 F30\"><img src=\"img/jarron.svg\" alt=\"\"></button>",
+       "seeds": [
+        "F27",
+        "F30",
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "button[data-src$=\"jarron-2.svg\"]",
+       "html": "<button data-src=\"img/jarron-2.svg\" data-seed=\"F27\"><img src=\"img/jarron-2.svg\" alt=\"\"></button>",
+       "seeds": [
+        "F27",
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "button[data-src$=\"jarron-3.svg\"]",
+       "html": "<button data-src=\"img/jarron-3.svg\" data-seed=\"F27\"><img src=\"img/jarron-3.svg\" alt=\"\"></button>",
+       "seeds": [
+        "F27",
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-button-name.png"
+    },
+    {
+     "rule": "color-contrast",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "1.4.3"
+     ],
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".low",
+       "html": "<p class=\"low\" data-seed=\"F33\">Thrown by hand on a kick wheel in Moca, fired at 1,100 °C and finished with natural pigments. 28 cm tall. Each piece varies slightly.</p>",
+       "seeds": [
+        "F33",
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-color-contrast.png"
+    },
+    {
+     "rule": "frame-title",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "4.1.2"
+     ],
+     "help": "Frames must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+     "nodes": [
+      {
+       "target": "iframe",
+       "html": "<iframe src=\"guia.html\" data-seed=\"F31\"></iframe>",
+       "seeds": [
+        "F31",
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-frame-title.png"
+    },
+    {
+     "rule": "heading-order",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "Heading levels should only increase by one",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+     "nodes": [
+      {
+       "target": "section:nth-child(2) > h4",
+       "html": "<h4>From the workshop</h4>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-heading-order.png"
+    },
+    {
+     "rule": "html-has-lang",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "3.1.1"
+     ],
+     "help": "<html> element must have a lang attribute",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html data-seed=\"F32\">",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-html-has-lang.png"
+    },
+    {
+     "rule": "image-alt",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "1.1.1"
+     ],
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "nodes": [
+      {
+       "target": "img[src$=\"logo.svg\"]",
+       "html": "<img src=\"img/logo.svg\" width=\"44\" height=\"44\">",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-image-alt.png"
+    },
+    {
+     "rule": "landmark-one-main",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "Document should have one main landmark",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html data-seed=\"F32\">",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-landmark-one-main.png"
+    },
+    {
+     "rule": "link-name",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "2.4.4",
+      "4.1.2"
+     ],
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "nodes": [
+      {
+       "target": "li:nth-child(1) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg></a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(2) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z\" fill=\"currentColor\"></path></svg></a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(3) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 20l1.3-4A8 8 0 1 1 8 19z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path></svg></a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-link-name.png"
+    },
+    {
+     "rule": "meta-viewport",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.4.4"
+     ],
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "nodes": [
+      {
+       "target": "meta[name=\"viewport\"]",
+       "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-meta-viewport.png"
+    },
+    {
+     "rule": "region",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "All page content should be contained by landmarks",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".demo-bar",
+       "html": "<div class=\"demo-bar\">Demo store · BEFORE: this version contains 40 accessibility barriers on purpose. <a href=\"../despues/\">See the fixed version</a> · <a href=\"../\">Case study</a></div>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".logo",
+       "html": "<a class=\"logo\" href=\"index.html\"><img src=\"img/logo.svg\" width=\"44\" height=\"44\"><span>Casa Tamarindo</span></a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "div[data-menu-trigger=\"shop-menu\"]",
+       "html": "<div class=\"pill-btn\" data-menu-trigger=\"shop-menu\">Shop ▾</div>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "a[href$=\"producto.html\"]",
+       "html": "<a class=\"pill-btn\" href=\"producto.html\">Best seller</a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".cart-count",
+       "html": "<span class=\"cart-count\">0</span>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".gallery-main",
+       "html": "<div class=\"gallery-main\"><img id=\"main-img\" src=\"img/jarron.svg\" alt=\"Moca clay vase, front view\" width=\"320\" height=\"320\"></div>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "h1",
+       "html": "<h1>Moca clay vase</h1>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".price",
+       "html": "<p class=\"price\">$48</p>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".low",
+       "html": "<p class=\"low\" data-seed=\"F33\">Thrown by hand on a kick wheel in Moca, fired at 1,100 °C and finished with natural pigments. 28 cm tall. Each piece varies slightly.</p>",
+       "seeds": [
+        "F33",
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".row",
+       "html": "<div class=\"row\"><p><b>Quantity:</b> <span id=\"drag-val\">1</span> <span class=\"hint\">(drag the dot)</span></p><div class=\"drag\" data-seed=\"F29\"><div class=\"knob\"></div></div></div>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "section:nth-child(2)",
+       "html": "<section class=\"block\"><h4>From the workshop</h4><video controls=\"\" preload=\"metadata\" width=\"640\" height=\"360\" data-seed=\"F28\"><source src=\"media/taller.mp4\" type=\"video/mp4\"></video></section>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "section:nth-child(3) > h4",
+       "html": "<h4>Size guide</h4>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".site-foot > p",
+       "html": "<p>© 2026 Casa Tamarindo (fictional demo). Built by Jeremy López.</p>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-region.png"
+    },
+    {
+     "rule": "target-size",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "2.5.8"
+     ],
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "nodes": [
+      {
+       "target": "li:nth-child(1) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg></a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(2) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z\" fill=\"currentColor\"></path></svg></a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(3) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 20l1.3-4A8 8 0 1 1 8 19z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path></svg></a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-target-size.png"
+    },
+    {
+     "rule": "jp-video-captions",
+     "source": "custom",
+     "impact": "critical",
+     "wcag": [
+      "1.2.2"
+     ],
+     "help": "Video has no captions",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(3) > section:nth-of-type(1) > video",
+       "html": "<video controls=\"\" preload=\"metadata\" width=\"640\" height=\"360\" data-seed=\"F28\"><source src=\"media/taller.mp4\" type=\"video/mp4\"></video>",
+       "seeds": [
+        "F28",
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-jp-video-captions.png"
+    },
+    {
+     "rule": "jp-keyboard",
+     "source": "custom",
+     "impact": "critical",
+     "wcag": [
+      "2.1.1"
+     ],
+     "help": "Clickable element cannot be reached with the keyboard",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(2) > div > div > div",
+       "html": "<div class=\"pill-btn\" data-menu-trigger=\"shop-menu\">Shop ▾</div>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-jp-keyboard.png"
+    },
+    {
+     "rule": "jp-drag-alternative",
+     "source": "custom",
+     "impact": "serious",
+     "wcag": [
+      "2.5.7"
+     ],
+     "help": "Dragging is the only way to operate the control",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div",
+       "html": "<div class=\"drag\" data-seed=\"F29\"><div class=\"knob\"></div></div>",
+       "seeds": [
+        "F29",
+        "F32"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/producto-jp-drag-alternative.png"
+    },
+    {
+     "rule": "jp-focus-visible",
+     "source": "custom",
+     "impact": "serious",
+     "wcag": [
+      "2.4.7"
+     ],
+     "help": "Keyboard focus is not visible",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(1) > a:nth-of-type(1)",
+       "html": "<a href=\"../despues/\">See the fixed version</a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(1) > a:nth-of-type(2)",
+       "html": "<a href=\"../\">Case study</a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > a",
+       "html": "<a class=\"logo\" href=\"index.html\"><img src=\"img/logo.svg\" width=\"44\" height=\"44\"><span>Casa Tamarindo</span></a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > div > a",
+       "html": "<a class=\"pill-btn\" href=\"producto.html\">Best seller</a>",
+       "seeds": [
+        "F32"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > div > button",
+       "html": "<button class=\"pill-btn cart-link\" data-go=\"checkout.html\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 4h2l2.4 11h11l2-8H6.3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path><circle cx=\"9\" cy=\"19.5\" r=\"1.6\" fill=\"",
+       "seeds": [
+        "F32"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)",
+       "html": "<button data-src=\"img/jarron.svg\" aria-pressed=\"yes\" data-seed=\"F27 F30\"><img src=\"img/jarron.svg\" alt=\"\"></button>",
+       "seeds": [
+        "F27",
+        "F30",
+        "F32"
+       ],
+       "state": "keyboard"
+      }
+     ],
+     "screenshot": "img/producto-jp-focus-visible.png"
+    }
+   ]
+  },
+  {
+   "name": "checkout",
+   "url": "http://127.0.0.1:4310/antes/checkout.html",
+   "findings": [
+    {
+     "rule": "autocomplete-valid",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "1.3.5"
+     ],
+     "help": "autocomplete attribute must be used correctly",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/autocomplete-valid?application=axeAPI",
+     "nodes": [
+      {
+       "target": "#name",
+       "html": "<input type=\"text\" id=\"name\" name=\"name\" autocomplete=\"nombre\" data-required=\"\" data-seed=\"F34 F37\">",
+       "seeds": [
+        "F34",
+        "F37",
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-autocomplete-valid.png"
+    },
+    {
+     "rule": "button-name",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "4.1.2"
+     ],
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".cart-link",
+       "html": "<button class=\"pill-btn cart-link\" data-go=\"checkout.html\">",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-button-name.png"
+    },
+    {
+     "rule": "color-contrast",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "1.4.3"
+     ],
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".btn",
+       "html": "<button class=\"btn low-btn\" type=\"submit\" data-seed=\"F40\">Place order</button>",
+       "seeds": [
+        "F40",
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-color-contrast.png"
+    },
+    {
+     "rule": "document-title",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "2.4.2"
+     ],
+     "help": "Documents must have <title> element to aid in navigation",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=axeAPI",
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html data-seed=\"F38\">",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-document-title.png"
+    },
+    {
+     "rule": "html-has-lang",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "3.1.1"
+     ],
+     "help": "<html> element must have a lang attribute",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html data-seed=\"F38\">",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-html-has-lang.png"
+    },
+    {
+     "rule": "image-alt",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "1.1.1"
+     ],
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "nodes": [
+      {
+       "target": "img",
+       "html": "<img src=\"img/logo.svg\" width=\"44\" height=\"44\">",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-image-alt.png"
+    },
+    {
+     "rule": "label",
+     "source": "axe",
+     "impact": "critical",
+     "wcag": [
+      "4.1.2"
+     ],
+     "help": "Form elements must have labels",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+     "nodes": [
+      {
+       "target": "#name",
+       "html": "<input type=\"text\" id=\"name\" name=\"name\" autocomplete=\"nombre\" data-required=\"\" data-seed=\"F34 F37\">",
+       "seeds": [
+        "F34",
+        "F37",
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "#email",
+       "html": "<input type=\"email\" id=\"email\" name=\"email\" autocomplete=\"email\" data-required=\"\" data-seed=\"F34\">",
+       "seeds": [
+        "F34",
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "#address",
+       "html": "<input type=\"text\" id=\"address\" name=\"address\" autocomplete=\"street-address\" data-required=\"\" data-seed=\"F34\">",
+       "seeds": [
+        "F34",
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "#city",
+       "html": "<input type=\"text\" id=\"city\" name=\"city\" autocomplete=\"address-level2\" data-required=\"\" data-seed=\"F34\">",
+       "seeds": [
+        "F34",
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "#phone",
+       "html": "<input type=\"tel\" id=\"phone\" name=\"phone\" autocomplete=\"tel\" data-seed=\"F34\">",
+       "seeds": [
+        "F34",
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "#ship-std",
+       "html": "<input type=\"radio\" name=\"ship\" id=\"ship-std\" value=\"std\" data-required=\"\">",
+       "seeds": [
+        "F39",
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "#ship-exp",
+       "html": "<input type=\"radio\" name=\"ship\" id=\"ship-exp\" value=\"exp\">",
+       "seeds": [
+        "F39",
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-label.png"
+    },
+    {
+     "rule": "landmark-one-main",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "Document should have one main landmark",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html data-seed=\"F38\">",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-landmark-one-main.png"
+    },
+    {
+     "rule": "link-name",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "2.4.4",
+      "4.1.2"
+     ],
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "nodes": [
+      {
+       "target": "li:nth-child(1) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg></a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(2) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z\" fill=\"currentColor\"></path></svg></a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(3) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 20l1.3-4A8 8 0 1 1 8 19z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path></svg></a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-link-name.png"
+    },
+    {
+     "rule": "region",
+     "source": "axe",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1 (best practice)"
+     ],
+     "help": "All page content should be contained by landmarks",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+     "nodes": [
+      {
+       "target": ".demo-bar",
+       "html": "<div class=\"demo-bar\">Demo store · BEFORE: this version contains 40 accessibility barriers on purpose. <a href=\"../despues/\">See the fixed version</a> · <a href=\"../\">Case study</a></div>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".logo",
+       "html": "<a class=\"logo\" href=\"index.html\"><img src=\"img/logo.svg\" width=\"44\" height=\"44\"><span>Casa Tamarindo</span></a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "div[data-menu-trigger=\"shop-menu\"]",
+       "html": "<div class=\"pill-btn\" data-menu-trigger=\"shop-menu\">Shop ▾</div>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "a[href$=\"producto.html\"]",
+       "html": "<a class=\"pill-btn\" href=\"producto.html\">Best seller</a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".cart-count",
+       "html": "<span class=\"cart-count\">0</span>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "h1",
+       "html": "<h1>Checkout</h1>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".wrap:nth-child(3) > p:nth-child(2)",
+       "html": "<p>Order: <span id=\"summary\">Your cart is empty (demo).</span></p>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".cols-2 > div:nth-child(1)",
+       "html": "<div>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "div[data-seed=\"F39\"]",
+       "html": "<div data-seed=\"F39\"><p><b>Shipping method</b></p><div class=\"check\"><input type=\"radio\" name=\"ship\" id=\"ship-std\" value=\"std\" data-required=\"\"> Standard, 6–9 days ($8)</div><div class=\"check\"><input type=\"radio\" name=\"ship\" id=\"ship-exp\" value=\"exp\"> Express, 2–3 days ($24)</div></div>",
+       "seeds": [
+        "F39",
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".puzzle",
+       "html": "<div class=\"puzzle\" data-seed=\"F36\"><span>Drag the piece into the hole to prove you are human</span><div class=\"piece\"></div><div class=\"hole\"></div></div>",
+       "seeds": [
+        "F36",
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": ".site-foot > p",
+       "html": "<p>© 2026 Casa Tamarindo (fictional demo). Built by Jeremy López.</p>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "#errors",
+       "html": "<p id=\"errors\" class=\"err-red\" data-seed=\"F35\">Please fix the fields in red and complete the puzzle</p>",
+       "seeds": [
+        "F35",
+        "F38"
+       ],
+       "state": "form-errors"
+      }
+     ],
+     "screenshot": "img/checkout-region.png"
+    },
+    {
+     "rule": "target-size",
+     "source": "axe",
+     "impact": "serious",
+     "wcag": [
+      "2.5.8"
+     ],
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "nodes": [
+      {
+       "target": "li:nth-child(1) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></rect><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg></a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(2) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z\" fill=\"currentColor\"></path></svg></a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "li:nth-child(3) > a[href=\"#\"]",
+       "html": "<a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 20l1.3-4A8 8 0 1 1 8 19z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path></svg></a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-target-size.png"
+    },
+    {
+     "rule": "jp-radio-group",
+     "source": "custom",
+     "impact": "moderate",
+     "wcag": [
+      "1.3.1"
+     ],
+     "help": "Radio buttons have no group label",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "#checkout > div > div:nth-of-type(2) > div:nth-of-type(1)",
+       "html": "<div data-seed=\"F39\"><p><b>Shipping method</b></p><div class=\"check\"><input type=\"radio\" name=\"ship\" id=\"ship-std\" value=\"std\" data-required=\"\" style=\"\"> Standard, 6–9 days ($8)</div><div class=\"check\"><input type=\"radio\" name=\"ship\" id=\"ship-exp\" value=\"exp\" style=\"\"> Express, 2–3 days ($24)</div><",
+       "seeds": [
+        "F39",
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-jp-radio-group.png"
+    },
+    {
+     "rule": "jp-keyboard",
+     "source": "custom",
+     "impact": "critical",
+     "wcag": [
+      "2.1.1"
+     ],
+     "help": "Clickable element cannot be reached with the keyboard",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(2) > div > div > div",
+       "html": "<div class=\"pill-btn\" data-menu-trigger=\"shop-menu\">Shop ▾</div>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-jp-keyboard.png"
+    },
+    {
+     "rule": "jp-drag-alternative",
+     "source": "custom",
+     "impact": "serious",
+     "wcag": [
+      "2.5.7"
+     ],
+     "help": "Dragging is the only way to operate the control",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "#checkout > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+       "html": "<div class=\"piece\"></div>",
+       "seeds": [
+        "F36",
+        "F38"
+       ],
+       "state": "base"
+      }
+     ],
+     "screenshot": "img/checkout-jp-drag-alternative.png"
+    },
+    {
+     "rule": "jp-cognitive-auth",
+     "source": "custom",
+     "impact": "serious",
+     "wcag": [
+      "3.3.8"
+     ],
+     "help": "Puzzle or cognitive test required to complete the task",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "#checkout > div > div:nth-of-type(2) > div:nth-of-type(2)",
+       "html": "<div class=\"puzzle\" data-seed=\"F36\"><span>Drag the piece into the hole to prove you are human</span><div class=\"piece\"></div><div class=\"hole\"></div></div>",
+       "seeds": [
+        "F36",
+        "F38"
+       ],
+       "state": "base"
+      },
+      {
+       "target": "body > div:nth-of-type(3)",
+       "html": "<div class=\"wrap\"><h1>Checkout</h1><p>Order: <span id=\"summary\">Your cart is empty (demo).</span></p><p id=\"errors\" class=\"err-red\" data-seed=\"F35\">Please fix the fields in red and complete the puzzle</p><form id=\"checkout\" novalidate=\"\"><div class=\"cols-2\"><div><div class=\"row\"><span>Full name <spa",
+       "seeds": [
+        "F38"
+       ],
+       "state": "form-errors"
+      }
+     ],
+     "screenshot": "img/checkout-jp-cognitive-auth.png"
+    },
+    {
+     "rule": "jp-focus-visible",
+     "source": "custom",
+     "impact": "serious",
+     "wcag": [
+      "2.4.7"
+     ],
+     "help": "Keyboard focus is not visible",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "body > div:nth-of-type(1) > a:nth-of-type(1)",
+       "html": "<a href=\"../despues/\">See the fixed version</a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(1) > a:nth-of-type(2)",
+       "html": "<a href=\"../\">Case study</a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > a",
+       "html": "<a class=\"logo\" href=\"index.html\"><img src=\"img/logo.svg\" width=\"44\" height=\"44\"><span>Casa Tamarindo</span></a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > div > a",
+       "html": "<a class=\"pill-btn\" href=\"producto.html\">Best seller</a>",
+       "seeds": [
+        "F38"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "body > div:nth-of-type(2) > div > button",
+       "html": "<button class=\"pill-btn cart-link\" data-go=\"checkout.html\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 4h2l2.4 11h11l2-8H6.3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"></path><circle cx=\"9\" cy=\"19.5\" r=\"1.6\" fill=\"",
+       "seeds": [
+        "F38"
+       ],
+       "state": "keyboard"
+      },
+      {
+       "target": "#name",
+       "html": "<input type=\"text\" id=\"name\" name=\"name\" autocomplete=\"nombre\" data-required=\"\" data-seed=\"F34 F37\">",
+       "seeds": [
+        "F34",
+        "F37",
+        "F38"
+       ],
+       "state": "keyboard"
+      }
+     ],
+     "screenshot": "img/checkout-jp-focus-visible.png"
+    },
+    {
+     "rule": "jp-form-errors",
+     "source": "custom",
+     "impact": "serious",
+     "wcag": [
+      "3.3.1"
+     ],
+     "help": "Error messages are not tied to their fields",
+     "help_url": "",
+     "nodes": [
+      {
+       "target": "#errors",
+       "html": "<p id=\"errors\" class=\"err-red\" data-seed=\"F35\">Please fix the fields in red and complete the puzzle</p>",
+       "seeds": [
+        "F35",
+        "F38"
+       ],
+       "state": "form-errors"
+      }
+     ],
+     "screenshot": "img/checkout-jp-form-errors.png"
+    }
+   ]
+  }
+ ]
+}

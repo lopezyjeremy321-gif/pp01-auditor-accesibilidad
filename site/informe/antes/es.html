@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auditoría de accesibilidad · Casa Tamarindo (demo) · Before</title><meta name="robots" content="noindex"><link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../case.css"><script src="../../site.js" defer></script></head>
+<body><a class="skip" href="#main">Saltar al contenido</a>
+<div class="wrap"><header class="top"><a class="brand" href="../../es/">WCAG Auditor</a>
+<nav aria-label="Report"><a class="chip" href="en.html" lang="en">English version</a><a class="chip" href="auditoria-es.pdf">Descargar PDF</a><button class="theme-btn" id="theme" type="button">Oscuro / claro</button></nav></header></div>
+<main id="main" class="wrap">
+<div class="hero"><p class="kicker">Auditoría de accesibilidad · 2026-12-01</p><h1>Casa Tamarindo (demo) · Before</h1><p class="lede">Norma: WCAG 2.2 nivel AA (también la base web de la EN 301 549 V4.1.1). Relevante para la ADA (EE. UU.) y la Ley Europea de Accesibilidad (UE).</p></div>
+<section aria-labelledby="sum"><h2 id="sum">Resumen ejecutivo</h2>
+<div class="score"><div><div class="n">4</div><div class="l">Páginas auditadas</div></div>
+<div><div class="n">6</div><div class="l">Estados probados</div></div>
+<div><div class="n">33</div><div class="l">Tipos de problema</div></div>
+<div class="hl"><div class="n">193</div><div class="l">Instancias</div></div></div>
+<p><span class="pill critical">Crítico: 51</span> <span class="pill serious">Grave: 81</span> <span class="pill moderate">Moderado: 60</span> <span class="pill minor">Menor: 1</span> </p>
+<h3>Lo más urgente</h3><ol><li>Imagen sin texto alternativo (1.1.1)</li><li>Elemento clicable inalcanzable con el teclado (2.1.1)</li><li>Campo de formulario sin etiqueta (4.1.2)</li></ol>
+</section>
+<section aria-labelledby="fnd"><h2 id="fnd">Hallazgos por criterio WCAG</h2>
+<article class="finding critical"><h3>Imagen sin texto alternativo</h3>
+<p class="meta"><span class="pill critical">Crítico</span><span class="mono">WCAG 1.1.1</span><span class="mono">image-alt</span><span>Instancias: 14</span><span>Dónde: index, productos, producto, checkout</span><span>Estado: base</span></p>
+<img class="shot" src="img/index-image-alt.png" alt="Imagen sin texto alternativo: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;img src=&#34;img/logo.svg&#34; width=&#34;44&#34; height=&#34;44&#34;&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Agrega alt que describa la función de la imagen; alt=&#34;&#34; si es decorativa.</p><pre><code>&lt;img src=&#34;logo.svg&#34; alt=&#34;Casa Tamarindo, home&#34;&gt;</code></pre></article>
+<article class="finding critical"><h3>Elemento clicable inalcanzable con el teclado</h3>
+<p class="meta"><span class="pill critical">Crítico</span><span class="mono">WCAG 2.1.1</span><span class="mono">jp-keyboard</span><span>Instancias: 13</span><span>Dónde: index, productos, producto, checkout</span><span>Estado: base</span></p>
+<img class="shot" src="img/index-jp-keyboard.png" alt="Elemento clicable inalcanzable con el teclado: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;div class=&#34;pill-btn&#34; data-menu-trigger=&#34;shop-menu&#34;&gt;Shop ▾&lt;/div&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Usa un &lt;button&gt; real (o un &lt;a href&gt;) en lugar de un div o span clicable.</p><pre><code>&lt;button type=&#34;button&#34; class=&#34;btn&#34;&gt;Add &lt;span class=&#34;visually-hidden&#34;&gt;Moca clay vase&lt;/span&gt; to cart&lt;/button&gt;</code></pre></article>
+<article class="finding critical"><h3>Campo de formulario sin etiqueta</h3>
+<p class="meta"><span class="pill critical">Crítico</span><span class="mono">WCAG 4.1.2</span><span class="mono">label</span><span>Instancias: 12</span><span>Dónde: index, productos, checkout</span><span>Estado: base, modal-open</span></p>
+<img class="shot" src="img/index-label.png" alt="Campo de formulario sin etiqueta: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;input type=&#34;email&#34;&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Asocia un &lt;label for&gt; visible a cada campo.</p><pre><code>&lt;label for=&#34;email&#34;&gt;Email&lt;/label&gt;&lt;input id=&#34;email&#34; type=&#34;email&#34;&gt;</code></pre></article>
+<article class="finding critical"><h3>Botón sin nombre accesible</h3>
+<p class="meta"><span class="pill critical">Crítico</span><span class="mono">WCAG 4.1.2</span><span class="mono">button-name</span><span>Instancias: 8</span><span>Dónde: index, productos, producto, checkout</span><span>Estado: base, modal-open</span></p>
+<img class="shot" src="img/index-button-name.png" alt="Botón sin nombre accesible: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;button class=&#34;pill-btn cart-link&#34; data-go=&#34;checkout.html&#34;&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Da al botón texto visible o un aria-label; marca el icono con aria-hidden.</p><pre><code>&lt;button aria-label=&#34;Close&#34;&gt;&lt;svg aria-hidden=&#34;true&#34;&gt;…&lt;/svg&gt;&lt;/button&gt;</code></pre></article>
+<article class="finding critical"><h3>Rol ARIA sin los hijos que exige</h3>
+<p class="meta"><span class="pill critical">Crítico</span><span class="mono">WCAG 1.3.1</span><span class="mono">aria-required-children</span><span>Instancias: 1</span><span>Dónde: index</span><span>Estado: menu-open</span></p>
+<img class="shot" src="img/index-aria-required-children.png" alt="Rol ARIA sin los hijos que exige: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;ul class=&#34;submenu&#34; id=&#34;shop-menu&#34; role=&#34;menu&#34;&gt;&lt;li&gt;&lt;a href=&#34;productos.html&#34;&gt;All products&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&#34;productos.html#pottery&#34;&gt;Pottery&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&#34;productos.html#textiles&#34;&gt;Textiles&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> No uses role=&#34;menu&#34; para navegación: usa una lista con enlaces y un botón con aria-expanded.</p><pre><code>&lt;button aria-expanded=&#34;false&#34; aria-controls=&#34;shop-menu&#34;&gt;Shop&lt;/button&gt;&lt;ul id=&#34;shop-menu&#34;&gt;…&lt;/ul&gt;</code></pre></article>
+<article class="finding critical"><h3>Lista desplegable sin etiqueta</h3>
+<p class="meta"><span class="pill critical">Crítico</span><span class="mono">WCAG 4.1.2</span><span class="mono">select-name</span><span>Instancias: 1</span><span>Dónde: productos</span><span>Estado: base</span></p>
+<img class="shot" src="img/productos-select-name.png" alt="Lista desplegable sin etiqueta: productos" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;select&gt;&lt;option&gt;Featured&lt;/option&gt;&lt;option&gt;Price: low to high&lt;/option&gt;&lt;option&gt;Price: high to low&lt;/option&gt;&lt;/select&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Asocia un &lt;label for&gt; a la lista.</p><pre><code>&lt;label for=&#34;sort&#34;&gt;Sort by&lt;/label&gt;&lt;select id=&#34;sort&#34;&gt;…&lt;/select&gt;</code></pre></article>
+<article class="finding critical"><h3>Atributo ARIA con valor no válido</h3>
+<p class="meta"><span class="pill critical">Crítico</span><span class="mono">WCAG 4.1.2</span><span class="mono">aria-valid-attr-value</span><span>Instancias: 1</span><span>Dónde: producto</span><span>Estado: base</span></p>
+<img class="shot" src="img/producto-aria-valid-attr-value.png" alt="Atributo ARIA con valor no válido: producto" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;button data-src=&#34;img/jarron.svg&#34; aria-pressed=&#34;yes&#34;&gt;&lt;img src=&#34;img/jarron.svg&#34; alt=&#34;&#34;&gt;&lt;/button&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Usa los valores permitidos (aria-pressed=&#34;true&#34; o &#34;false&#34;).</p><pre><code>&lt;button aria-pressed=&#34;true&#34;&gt;…&lt;/button&gt;</code></pre></article>
+<article class="finding critical"><h3>Video sin subtítulos</h3>
+<p class="meta"><span class="pill critical">Crítico</span><span class="mono">WCAG 1.2.2</span><span class="mono">jp-video-captions</span><span>Instancias: 1</span><span>Dónde: producto</span><span>Estado: base</span></p>
+<img class="shot" src="img/producto-jp-video-captions.png" alt="Video sin subtítulos: producto" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;video controls=&#34;&#34; preload=&#34;metadata&#34; width=&#34;640&#34; height=&#34;360&#34;&gt;&lt;source src=&#34;media/taller.mp4&#34; type=&#34;video/mp4&#34;&gt;&lt;/video&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Agrega una pista de subtítulos (y subtítulos en español si el público es bilingüe) y ofrece la transcripción.</p><pre><code>&lt;track kind=&#34;captions&#34; src=&#34;taller.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34; default&gt;</code></pre></article>
+<article class="finding serious"><h3>El foco del teclado no es visible</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 2.4.7</span><span class="mono">jp-focus-visible</span><span>Instancias: 24</span><span>Dónde: index, productos, producto, checkout</span><span>Estado: keyboard</span></p>
+<img class="shot" src="img/index-jp-focus-visible.png" alt="El foco del teclado no es visible: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;button class=&#34;btn accent&#34; data-open-modal=&#34;&#34; tabindex=&#34;3&#34;&gt;Get 10% off&lt;/button&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> No quites el contorno sin reemplazo. Da a cada elemento interactivo un estilo :focus-visible claro con contraste de al menos 3:1.</p><pre><code>:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }</code></pre></article>
+<article class="finding serious"><h3>Contraste de texto insuficiente</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 1.4.3</span><span class="mono">color-contrast</span><span>Instancias: 12</span><span>Dónde: index, productos, producto, checkout</span><span>Estado: base</span></p>
+<img class="shot" src="img/index-color-contrast.png" alt="Contraste de texto insuficiente: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;p class=&#34;low&#34;&gt;Pottery, textiles and jewelry made by hand in the Dominican Republic. Shipped to the US and Spain.&lt;/p&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Sube el contraste a 4.5:1 (3:1 en texto grande) usando los tokens de color aprobados.</p><pre><code>color: var(--fg); /* 4.5:1 o más */</code></pre></article>
+<article class="finding serious"><h3>Enlace sin nombre accesible</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 2.4.4, 4.1.2</span><span class="mono">link-name</span><span>Instancias: 12</span><span>Dónde: index, productos, producto, checkout</span><span>Estado: base</span></p>
+<img class="shot" src="img/index-link-name.png" alt="Enlace sin nombre accesible: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;a href=&#34;#&#34;&gt;&lt;svg viewBox=&#34;0 0 24 24&#34; aria-hidden=&#34;true&#34; focusable=&#34;false&#34;&gt;&lt;rect x=&#34;3&#34; y=&#34;3&#34; width=&#34;18&#34; height=&#34;18&#34; rx=&#34;5&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34;&gt;&lt;/rect&gt;&lt;circle cx=&#34;12&#34; cy=&#34;12&#34; r=&#34;4&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34;&gt;&lt;/circle&gt;&lt;/svg&gt;&lt;/a&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Da al enlace texto o aria-label que diga a dónde lleva.</p><pre><code>&lt;a href=&#34;…&#34; aria-label=&#34;Casa Tamarindo on Instagram&#34;&gt;…&lt;/a&gt;</code></pre></article>
+<article class="finding serious"><h3>Objetivo táctil demasiado pequeño</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 2.5.8</span><span class="mono">target-size</span><span>Instancias: 12</span><span>Dónde: index, productos, producto, checkout</span><span>Estado: base</span></p>
+<img class="shot" src="img/index-target-size.png" alt="Objetivo táctil demasiado pequeño: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;a href=&#34;#&#34;&gt;&lt;svg viewBox=&#34;0 0 24 24&#34; aria-hidden=&#34;true&#34; focusable=&#34;false&#34;&gt;&lt;rect x=&#34;3&#34; y=&#34;3&#34; width=&#34;18&#34; height=&#34;18&#34; rx=&#34;5&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34;&gt;&lt;/rect&gt;&lt;circle cx=&#34;12&#34; cy=&#34;12&#34; r=&#34;4&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34;&gt;&lt;/circle&gt;&lt;/svg&gt;&lt;/a&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Haz que los controles midan al menos 24×24 px (mejor 44×44) o sepáralos.</p><pre><code>.social a { width: 44px; height: 44px; }</code></pre></article>
+<article class="finding serious"><h3>La página no declara su idioma</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 3.1.1</span><span class="mono">html-has-lang</span><span>Instancias: 4</span><span>Dónde: index, productos, producto, checkout</span><span>Estado: base</span></p>
+<img class="shot" src="img/index-html-has-lang.png" alt="La página no declara su idioma: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;html&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Agrega lang al elemento html.</p><pre><code>&lt;html lang=&#34;en&#34;&gt;</code></pre></article>
+<article class="finding serious"><h3>&lt;li&gt; elements must be contained in a &lt;ul&gt; or &lt;ol&gt;</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 1.3.1</span><span class="mono">listitem</span><span>Instancias: 3</span><span>Dónde: index</span><span>Estado: menu-open</span></p>
+<img class="shot" src="img/index-listitem.png" alt="&lt;li&gt; elements must be contained in a &lt;ul&gt; or &lt;ol&gt;: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;li&gt;&lt;a href=&#34;productos.html&#34;&gt;All products&lt;/a&gt;&lt;/li&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Consulta la documentación de la regla para el arreglo.</p></article>
+<article class="finding serious"><h3>Arrastrar es la única forma de usar el control</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 2.5.7</span><span class="mono">jp-drag-alternative</span><span>Instancias: 2</span><span>Dónde: producto, checkout</span><span>Estado: base</span></p>
+<img class="shot" src="img/producto-jp-drag-alternative.png" alt="Arrastrar es la única forma de usar el control: producto" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;div class=&#34;drag&#34;&gt;&lt;div class=&#34;knob&#34;&gt;&lt;/div&gt;&lt;/div&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Ofrece alternativas de un solo toque y de teclado, como botones − / + y un campo numérico.</p><pre><code>&lt;button aria-label=&#34;Decrease quantity&#34;&gt;−&lt;/button&gt;&lt;input type=&#34;number&#34; id=&#34;qty&#34;&gt;&lt;button aria-label=&#34;Increase quantity&#34;&gt;+&lt;/button&gt;</code></pre></article>
+<article class="finding serious"><h3>Se exige un rompecabezas o prueba cognitiva para terminar</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 3.3.8</span><span class="mono">jp-cognitive-auth</span><span>Instancias: 2</span><span>Dónde: checkout</span><span>Estado: base, form-errors</span></p>
+<img class="shot" src="img/checkout-jp-cognitive-auth.png" alt="Se exige un rompecabezas o prueba cognitiva para terminar: checkout" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;div class=&#34;puzzle&#34;&gt;&lt;span&gt;Drag the piece into the hole to prove you are human&lt;/span&gt;&lt;div class=&#34;piece&#34;&gt;&lt;/div&gt;&lt;div class=&#34;hole&#34;&gt;&lt;/div&gt;&lt;/div&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Quita el rompecabezas. Usa controles invisibles contra spam (campo trampa, límites de envío, puntuación en el servidor).</p><pre><code>&lt;!-- no CAPTCHA: server-side rate limit + honeypot field --&gt;</code></pre></article>
+<article class="finding serious"><h3>tabindex positivo altera el orden de tabulación</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 2.4.3 (best practice)</span><span class="mono">tabindex</span><span>Instancias: 1</span><span>Dónde: index</span><span>Estado: base</span></p>
+<img class="shot" src="img/index-tabindex.png" alt="tabindex positivo altera el orden de tabulación: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;button class=&#34;btn accent&#34; data-open-modal=&#34;&#34; tabindex=&#34;3&#34;&gt;Get 10% off&lt;/button&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Usa tabindex=&#34;0&#34; o el orden natural del HTML.</p><pre><code>&lt;button&gt;Get 10% off&lt;/button&gt;</code></pre></article>
+<article class="finding serious"><h3>Contenido en movimiento sin control de pausa</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 2.2.2</span><span class="mono">jp-carousel-pause</span><span>Instancias: 1</span><span>Dónde: index</span><span>Estado: timing</span></p>
+<img class="shot" src="img/index-jp-carousel-pause.png" alt="Contenido en movimiento sin control de pausa: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;div class=&#34;carousel&#34;&gt;&lt;div class=&#34;slides&#34;&gt;&lt;div class=&#34;slide&#34; hidden=&#34;&#34;&gt;&lt;img src=&#34;img/jarron.svg&#34;&gt;&lt;span class=&#34;cap&#34;&gt;Moca clay vase&lt;/span&gt;&lt;/div&gt;&lt;div class=&#34;slide&#34; hidden=&#34;&#34;&gt;&lt;img src=&#34;img/sombrero.svg&#34;&gt;&lt;span class=&#34;cap&#34;&gt;Cana palm hat&lt;/span&gt;&lt;/div&gt;&lt;div clas</code></pre>
+<p><strong>Arreglo sugerido:</strong> Agrega un botón visible de Pausa/Reproducir, detén la rotación al recibir foco y no la inicies si el usuario prefiere menos movimiento.</p><pre><code>&lt;button type=&#34;button&#34; aria-label=&#34;Pause slideshow&#34;&gt;Pause&lt;/button&gt;</code></pre></article>
+<article class="finding serious"><h3>El diálogo no gestiona el foco del teclado</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 2.4.3</span><span class="mono">jp-modal-focus</span><span>Instancias: 1</span><span>Dónde: index</span><span>Estado: modal-open</span></p>
+<img class="shot" src="img/index-jp-modal-focus.png" alt="El diálogo no gestiona el foco del teclado: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;div class=&#34;modal-fake&#34; id=&#34;newsletter&#34;&gt;&lt;div class=&#34;box&#34;&gt;&lt;div class=&#34;dialog-head&#34;&gt;&lt;b&gt;10% off your first order&lt;/b&gt;&lt;button class=&#34;icon-btn&#34; id=&#34;nl-close&#34;&gt;&lt;svg viewBox=&#34;0 0 24 24&#34; width=&#34;20&#34; height=&#34;20&#34; aria-hidden=&#34;true&#34; focusable=&#34;false&#34;&gt;&lt;path d=&#34;M6 6l12 12M18 6L6 18&#34; </code></pre>
+<p><strong>Arreglo sugerido:</strong> Usa un &lt;dialog&gt; nativo abierto con showModal(), o mueve el foco dentro del diálogo, mantenlo ahí mientras esté abierto y devuélvelo al botón al cerrar.</p><pre><code>&lt;dialog id=&#34;newsletter&#34; aria-labelledby=&#34;nl-title&#34;&gt;…&lt;/dialog&gt;
+&lt;script&gt;openBtn.onclick = () =&gt; dialog.showModal();&lt;/script&gt;</code></pre></article>
+<article class="finding serious"><h3>Elemento enfocable dentro de aria-hidden</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 4.1.2</span><span class="mono">aria-hidden-focus</span><span>Instancias: 1</span><span>Dónde: productos</span><span>Estado: base</span></p>
+<img class="shot" src="img/productos-aria-hidden-focus.png" alt="Elemento enfocable dentro de aria-hidden: productos" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;div aria-hidden=&#34;true&#34;&gt;&lt;p class=&#34;hint&#34;&gt;Free shipping over $120. &lt;a href=&#34;#ship&#34;&gt;Shipping info&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Quita aria-hidden o saca el enlace de esa región.</p><pre><code>&lt;p&gt;Free shipping over $120. &lt;a href=&#34;#ship&#34;&gt;Shipping info&lt;/a&gt;&lt;/p&gt;</code></pre></article>
+<article class="finding serious"><h3>Lista con hijos no válidos</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 1.3.1</span><span class="mono">list</span><span>Instancias: 1</span><span>Dónde: productos</span><span>Estado: base</span></p>
+<img class="shot" src="img/productos-list.png" alt="Lista con hijos no válidos: productos" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;ul class=&#34;grid&#34;&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Dentro de &lt;ul&gt; solo van &lt;li&gt;.</p><pre><code>&lt;ul class=&#34;grid&#34;&gt;&lt;li class=&#34;card&#34;&gt;…&lt;/li&gt;&lt;/ul&gt;</code></pre></article>
+<article class="finding serious"><h3>Tabla de datos sin celdas de encabezado</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 1.3.1</span><span class="mono">jp-table-headers</span><span>Instancias: 1</span><span>Dónde: productos</span><span>Estado: base</span></p>
+<img class="shot" src="img/productos-jp-table-headers.png" alt="Tabla de datos sin celdas de encabezado: productos" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Size&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Head circumference&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Brim width&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;S&lt;/td&gt;&lt;td&gt;48 cm&lt;/td&gt;&lt;td&gt;52 cm&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;M&lt;/td&gt;&lt;td&gt;54 cm&lt;/td&gt;&lt;td&gt;56 cm&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;L&lt;/td&gt;&lt;td&gt;58 cm&lt;/td&gt;&lt;td&gt;60 cm&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Usa &lt;th&gt; con scope para los encabezados de columna y fila, y agrega un &lt;caption&gt;.</p><pre><code>&lt;table&gt;&lt;caption&gt;Hat sizes&lt;/caption&gt;&lt;tr&gt;&lt;th scope=&#34;col&#34;&gt;Size&lt;/th&gt;…&lt;/tr&gt;&lt;/table&gt;</code></pre></article>
+<article class="finding serious"><h3>iframe sin título</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 4.1.2</span><span class="mono">frame-title</span><span>Instancias: 1</span><span>Dónde: producto</span><span>Estado: base</span></p>
+<img class="shot" src="img/producto-frame-title.png" alt="iframe sin título: producto" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;iframe src=&#34;guia.html&#34;&gt;&lt;/iframe&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Da al iframe un title que describa su contenido.</p><pre><code>&lt;iframe src=&#34;guia.html&#34; title=&#34;Size guide&#34;&gt;&lt;/iframe&gt;</code></pre></article>
+<article class="finding serious"><h3>Valor de autocomplete no válido</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 1.3.5</span><span class="mono">autocomplete-valid</span><span>Instancias: 1</span><span>Dónde: checkout</span><span>Estado: base</span></p>
+<img class="shot" src="img/checkout-autocomplete-valid.png" alt="Valor de autocomplete no válido: checkout" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;input type=&#34;text&#34; id=&#34;name&#34; name=&#34;name&#34; autocomplete=&#34;nombre&#34; data-required=&#34;&#34;&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Usa los tokens estándar (name, email, street-address, tel).</p><pre><code>&lt;input autocomplete=&#34;name&#34;&gt;</code></pre></article>
+<article class="finding serious"><h3>La página no tiene título</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 2.4.2</span><span class="mono">document-title</span><span>Instancias: 1</span><span>Dónde: checkout</span><span>Estado: base</span></p>
+<img class="shot" src="img/checkout-document-title.png" alt="La página no tiene título: checkout" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;html&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Agrega un &lt;title&gt; único y descriptivo.</p><pre><code>&lt;title&gt;Checkout · Casa Tamarindo&lt;/title&gt;</code></pre></article>
+<article class="finding serious"><h3>Los mensajes de error no están asociados a sus campos</h3>
+<p class="meta"><span class="pill serious">Grave</span><span class="mono">WCAG 3.3.1</span><span class="mono">jp-form-errors</span><span>Instancias: 1</span><span>Dónde: checkout</span><span>Estado: form-errors</span></p>
+<img class="shot" src="img/checkout-jp-form-errors.png" alt="Los mensajes de error no están asociados a sus campos: checkout" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;p id=&#34;errors&#34; class=&#34;err-red&#34;&gt;Please fix the fields in red and complete the puzzle&lt;/p&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Marca los campos inválidos con aria-invalid, enlaza cada mensaje con aria-describedby y muestra un resumen de errores que reciba el foco.</p><pre><code>&lt;input id=&#34;email&#34; aria-invalid=&#34;true&#34; aria-describedby=&#34;email-err&#34;&gt;
+&lt;p class=&#34;err&#34; id=&#34;email-err&#34;&gt;Enter an email address like name@example.com&lt;/p&gt;</code></pre></article>
+<article class="finding moderate"><h3>Contenido fuera de las regiones de la página</h3>
+<p class="meta"><span class="pill moderate">Moderado</span><span class="mono">WCAG 1.3.1 (best practice)</span><span class="mono">region</span><span>Instancias: 50</span><span>Dónde: index, productos, producto, checkout</span><span>Estado: base, form-errors, menu-open, modal-open</span></p>
+<img class="shot" src="img/index-region.png" alt="Contenido fuera de las regiones de la página: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;div class=&#34;demo-bar&#34;&gt;Demo store · BEFORE: this version contains 40 accessibility barriers on purpose. &lt;a href=&#34;../despues/&#34;&gt;See the fixed version&lt;/a&gt; · &lt;a href=&#34;../&#34;&gt;Case study&lt;/a&gt;&lt;/div&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Coloca todo el contenido dentro de header, nav, main, aside o footer.</p><pre><code>&lt;main id=&#34;main&#34;&gt;…&lt;/main&gt;</code></pre></article>
+<article class="finding moderate"><h3>La página no tiene región principal</h3>
+<p class="meta"><span class="pill moderate">Moderado</span><span class="mono">WCAG 1.3.1 (best practice)</span><span class="mono">landmark-one-main</span><span>Instancias: 4</span><span>Dónde: index, productos, producto, checkout</span><span>Estado: base</span></p>
+<img class="shot" src="img/index-landmark-one-main.png" alt="La página no tiene región principal: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;html&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Envuelve el contenido principal en &lt;main&gt;.</p><pre><code>&lt;main id=&#34;main&#34;&gt;…&lt;/main&gt;</code></pre></article>
+<article class="finding moderate"><h3>Niveles de encabezado saltados</h3>
+<p class="meta"><span class="pill moderate">Moderado</span><span class="mono">WCAG 1.3.1 (best practice)</span><span class="mono">heading-order</span><span>Instancias: 3</span><span>Dónde: index, productos, producto</span><span>Estado: base</span></p>
+<img class="shot" src="img/index-heading-order.png" alt="Niveles de encabezado saltados: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;h4&gt;Featured this week&lt;/h4&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Usa los encabezados en orden (h1, h2, h3) sin saltar niveles.</p><pre><code>&lt;h2&gt;Featured this week&lt;/h2&gt;</code></pre></article>
+<article class="finding moderate"><h3>Fragmento en otro idioma sin marcar</h3>
+<p class="meta"><span class="pill moderate">Moderado</span><span class="mono">WCAG 3.1.2</span><span class="mono">jp-lang-parts</span><span>Instancias: 1</span><span>Dónde: index</span><span>Estado: base</span></p>
+<img class="shot" src="img/index-jp-lang-parts.png" alt="Fragmento en otro idioma sin marcar: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;p class=&#34;note-es&#34;&gt;Todas nuestras piezas se hacen a mano en talleres familiares de Moca y Higüey, con barro local y tintes naturales. Cada compra apoya directamente a las artesanas.&lt;/p&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Marca el texto en otro idioma con el atributo lang para que el lector de pantalla cambie la pronunciación.</p><pre><code>&lt;p lang=&#34;es&#34;&gt;Todas nuestras piezas se hacen a mano…&lt;/p&gt;</code></pre></article>
+<article class="finding moderate"><h3>El viewport impide hacer zoom</h3>
+<p class="meta"><span class="pill moderate">Moderado</span><span class="mono">WCAG 1.4.4</span><span class="mono">meta-viewport</span><span>Instancias: 1</span><span>Dónde: producto</span><span>Estado: base</span></p>
+<img class="shot" src="img/producto-meta-viewport.png" alt="El viewport impide hacer zoom: producto" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;meta name=&#34;viewport&#34; content=&#34;width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no&#34;&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Quita user-scalable=no y maximum-scale.</p><pre><code>&lt;meta name=&#34;viewport&#34; content=&#34;width=device-width, initial-scale=1&#34;&gt;</code></pre></article>
+<article class="finding moderate"><h3>Botones de opción sin etiqueta de grupo</h3>
+<p class="meta"><span class="pill moderate">Moderado</span><span class="mono">WCAG 1.3.1</span><span class="mono">jp-radio-group</span><span>Instancias: 1</span><span>Dónde: checkout</span><span>Estado: base</span></p>
+<img class="shot" src="img/checkout-jp-radio-group.png" alt="Botones de opción sin etiqueta de grupo: checkout" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;div&gt;&lt;p&gt;&lt;b&gt;Shipping method&lt;/b&gt;&lt;/p&gt;&lt;div class=&#34;check&#34;&gt;&lt;input type=&#34;radio&#34; name=&#34;ship&#34; id=&#34;ship-std&#34; value=&#34;std&#34; data-required=&#34;&#34; style=&#34;&#34;&gt; Standard, 6–9 days ($8)&lt;/div&gt;&lt;div class=&#34;check&#34;&gt;&lt;input type=&#34;radio&#34; name=&#34;ship&#34; id=&#34;ship-exp&#34; value=&#34;exp&#34; style=&#34;&#34;&gt; Express, 2–3 days ($24)&lt;/div&gt;&lt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Agrupa las opciones en un &lt;fieldset&gt; con &lt;legend&gt; y da a cada una su &lt;label&gt;.</p><pre><code>&lt;fieldset&gt;&lt;legend&gt;Shipping method&lt;/legend&gt;…&lt;/fieldset&gt;</code></pre></article>
+<article class="finding minor"><h3>Encabezado vacío</h3>
+<p class="meta"><span class="pill minor">Menor</span><span class="mono">WCAG 1.3.1 (best practice)</span><span class="mono">empty-heading</span><span>Instancias: 1</span><span>Dónde: index</span><span>Estado: base</span></p>
+<img class="shot" src="img/index-empty-heading.png" alt="Encabezado vacío: index" loading="lazy">
+<p><strong>Ejemplo:</strong></p><pre><code>&lt;h2&gt;&lt;/h2&gt;</code></pre>
+<p><strong>Arreglo sugerido:</strong> Elimina el encabezado vacío; usa márgenes para el espacio.</p><pre><code>&lt;!-- sin &lt;h2&gt;&lt;/h2&gt; --&gt;</code></pre></article>
+
+</section>
+<section aria-labelledby="man"><h2 id="man">Revisión manual (las herramientas automáticas no pueden juzgar esto)</h2><ul class="checklist">
+<li><input type="checkbox" id="chk-1"><label for="chk-1">Completar la tarea principal (buscar un producto, añadirlo al carrito, pagar) solo con teclado.</label></li><li><input type="checkbox" id="chk-2"><label for="chk-2">El orden del foco sigue el orden visual y el foco siempre se ve.</label></li><li><input type="checkbox" id="chk-3"><label for="chk-3">Prueba con lector de pantalla NVDA + Firefox y VoiceOver + Safari: nombres, roles, estados, anuncios.</label></li><li><input type="checkbox" id="chk-4"><label for="chk-4">Zoom al 200 % y 400 %: no se pierde contenido ni hay desplazamiento horizontal a 320 px CSS (reflow).</label></li><li><input type="checkbox" id="chk-5"><label for="chk-5">Espaciado de texto (interlineado 1,5, espaciado 0,12em): nada se superpone ni se corta.</label></li><li><input type="checkbox" id="chk-6"><label for="chk-6">Calidad del texto alternativo: las imágenes describen su función y las decorativas están ocultas.</label></li><li><input type="checkbox" id="chk-7"><label for="chk-7">Los subtítulos son exactos y sincronizados; hay transcripción.</label></li><li><input type="checkbox" id="chk-8"><label for="chk-8">Contenido en español: alt, subtítulos y lenguaje claro revisados por hablante nativo.</label></li><li><input type="checkbox" id="chk-9"><label for="chk-9">Los mensajes de error explican cómo corregir; no se borra lo escrito al fallar.</label></li><li><input type="checkbox" id="chk-10"><label for="chk-10">Nada parpadea más de tres veces por segundo; el movimiento se puede pausar.</label></li><li><input type="checkbox" id="chk-11"><label for="chk-11">Los objetivos táctiles miden al menos 24×24 px en móvil; ningún gesto exige solo arrastrar.</label></li><li><input type="checkbox" id="chk-12"><label for="chk-12">La ayuda y el contacto aparecen en el mismo lugar en todas las páginas (3.2.6).</label></li></ul></section>
+<section aria-labelledby="met"><h2 id="met">Método y límites</h2><p>Cada página se cargó en Chromium y se probó con axe-core 4.14 más comprobaciones propias de foco visible, manejo del foco en diálogos, contenido en movimiento, subtítulos, idioma de fragmentos, controles solo con ratón, alternativas al arrastre, pruebas cognitivas y asociación de errores. Los estados interactivos (menú abierto, diálogo abierto, formulario con errores) se probaron aparte. Las herramientas automáticas encuentran una parte de las barreras; la revisión manual cubre el resto.</p>
+<p class="disclaimer">This report documents conformance findings at a point in time. It is not a legal certification or a guarantee of compliance.<br><span lang="es">Este informe documenta hallazgos de conformidad en un momento dado. No es una certificación legal ni una garantía de cumplimiento.</span></p></section>
+</main><footer class="wrap"><p>Auditoría de Jeremy López · Jeiperd Solutions · <a href="../../es/">Volver al caso de estudio</a></p></footer></body></html>
