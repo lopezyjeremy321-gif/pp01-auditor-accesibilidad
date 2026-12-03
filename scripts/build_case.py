@@ -164,3 +164,5 @@ def main(skip_reports=False):
 
 if __name__ == "__main__":
     main(skip_reports="--sin-informes" in sys.argv)
+    import seo  # SEO: og/twitter/JSON-LD que falten (scripts/seo.py)
+    print("SEO completado en", seo.completar(ROOT), "páginas")
