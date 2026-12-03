@@ -1,0 +1,26 @@
+name: weekly-accessibility-monitor
+on:
+  schedule:
+    - cron: "0 12 * * 1"   # lunes 12:00 UTC
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - name: Re-audit the fixed store
+        run: python -m auditor.cli audit https://pp01-wcag-auditor.vercel.app/despues/ --config auditor/config_demo.json --out salida/semana.json
+      - name: Compare with baseline (fails on regressions)
+        run: python -m auditor.cli compare verificacion/auditoria-despues.json salida/semana.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: weekly-audit
+          path: salida/
