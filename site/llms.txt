@@ -1,0 +1,13 @@
+# WCAG 2.2 audit tool case study: 40 of 40 barriers found
+
+> Case study: an automated and manual WCAG 2.2 AA audit tool (Playwright, axe-core) tested on a demo store with 40 seeded barriers. Before/after stores.
+
+## Pages
+- [WCAG 2.2 audit tool case study: 40 of 40 barriers found](https://pp01-wcag-auditor.vercel.app/): Case study: an automated and manual WCAG 2.2 AA audit tool (Playwright, axe-core) tested on a demo store with 40 seeded barriers. Before/after stores.
+- [Herramienta de auditoría WCAG 2.2: caso con 40 barreras](https://pp01-wcag-auditor.vercel.app/es/): Caso de estudio: auditoría WCAG 2.2 AA automática y manual (Playwright y axe-core) en una tienda demo con 40 barreras sembradas. Tienda antes y después.
+
+## About
+- Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
+- Contact: jeremy@jeiperdservices.com
+
+<!-- generado por scripts/seo.py -->
