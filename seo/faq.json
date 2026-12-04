@@ -23,6 +23,182 @@
     {
       "q": "Does the audit report mean my store is legally compliant?",
       "a": "No. The report documents conformance findings at a point in time; it is not a legal sign-off or a promise of compliance."
+    },
+    {
+      "q": "What does it mean for an online store to follow WCAG 2.2 level AA?",
+      "a": "WCAG 2.2 is the W3C's web accessibility guideline, and AA is the middle level that companies and regulations usually use as the reference. It covers things like contrast, keyboard use, alt text, captions and understandable forms."
+    },
+    {
+      "q": "How many accessibility barriers did the auditor find in the demo store?",
+      "a": "All 40 barriers seeded on purpose, 40 out of 40, and after fixing them there were 0 automated findings. A script measured it; it is not an estimate."
+    },
+    {
+      "q": "How many accessibility problems did the broken store have in total?",
+      "a": "193 instances of 33 problem types across 4 pages and their interactive states, because the same barrier repeats across many elements."
+    },
+    {
+      "q": "Which pages of the Casa Tamarindo store did the audit cover?",
+      "a": "The homepage, the product listing, the product page and checkout, each also with its menu open, its dialog open or its form showing errors."
+    },
+    {
+      "q": "Can you buy from the fixed store using only the keyboard?",
+      "a": "Yes, the full purchase works with the keyboard alone in the fixed version. In the broken version, for example, the add buttons were built with divs and did not respond to the keyboard."
+    },
+    {
+      "q": "What Lighthouse accessibility score did the case page, the store and the report get?",
+      "a": "100 out of 100 on all three: the case page, the fixed store and the report. Lighthouse is a useful signal, but it does not replace manual review."
+    },
+    {
+      "q": "Which tools does this accessibility auditor use under the hood?",
+      "a": "Playwright with Chromium to open pages and their states, axe-core 4.14 for automated rules and 11 custom checks for what axe does not test."
+    },
+    {
+      "q": "Can the auditor's custom checks give false positives?",
+      "a": "They can, because they are heuristics; that is why each finding from those checks gets confirmed by hand before it is accepted."
+    },
+    {
+      "q": "How do you know the 100% detection rate is not inflated?",
+      "a": "Each barrier is marked on its exact element, and detection counts only when the rule points at that node, not when the rule shows up anywhere on the page."
+    },
+    {
+      "q": "In what format and languages does the accessibility report come?",
+      "a": "In HTML and PDF, in English and Spanish. You can open the sample report for the broken store and the one for the fixed store from the case page."
+    },
+    {
+      "q": "What does the 12-point manual review checklist include?",
+      "a": "Keyboard-only checkout, focus order and visibility, screen reader, zoom and reflow, text spacing, alt text quality, captions, Spanish content, error messages, flashing, touch target size and help in a consistent place."
+    },
+    {
+      "q": "Which screen readers are used to test the store in the manual review?",
+      "a": "NVDA with Firefox and VoiceOver with Safari, checking the names, roles, states and announcements of each control."
+    },
+    {
+      "q": "What is reflow and why is the store tested at 400% zoom?",
+      "a": "Reflow means content rearranges without being lost or forcing horizontal scrolling at 320 CSS px. It is tested at 200% and 400% because many people with low vision browse that way."
+    },
+    {
+      "q": "How does the weekly accessibility monitoring work?",
+      "a": "The site is re-audited and compared with the previous audit; if new problems appear, the comparison fails and flags them. In the demo it runs every Monday with GitHub Actions on the fixed store."
+    },
+    {
+      "q": "What is the WCAG auditor's prospecting mode?",
+      "a": "An automated, partial check of a single page, the homepage, in one visit like a normal visitor: it respects robots.txt, does not crawl or submit forms and produces a 2-page PDF. It is not an audit."
+    },
+    {
+      "q": "Does the auditor detect whether my store has an accessibility overlay widget installed?",
+      "a": "Yes, prospecting mode recognizes known overlays such as accessiBe, UserWay, AudioEye or EqualWeb and notes it in the PDF, pointing out that an overlay does not make a site conform to WCAG."
+    },
+    {
+      "q": "Can I use this auditor to check another company's website?",
+      "a": "Only the demo store, your own sites or sites with written permission from the owner. Prospecting mode is limited to one visit to the homepage."
+    },
+    {
+      "q": "Is the WCAG auditor open source?",
+      "a": "Yes, the code is published under the MIT license, so you can read it and run it on your own sites."
+    },
+    {
+      "q": "How do I run the accessibility auditor myself on my computer?",
+      "a": "Install the dependencies with pip, install Chromium through Playwright and run the audit command with the base URL and a config file; then report builds the report and compare detects regressions."
+    },
+    {
+      "q": "Does the Casa Tamarindo demo store process real payments?",
+      "a": "No. There are no real payments or customer data; the checkout form exists only to show barriers such as unlabeled fields or poorly linked errors."
+    },
+    {
+      "q": "Why is low-contrast text an accessibility problem?",
+      "a": "Because it is hard to read with low vision, in sunlight or on poor screens. Criterion 1.4.3 generally asks for a 4.5 to 1 contrast ratio for normal text and 3 to 1 for large text."
+    },
+    {
+      "q": "Why does an auto-rotating carousel with no pause button fail WCAG?",
+      "a": "Criterion 2.2.2 requires a way to pause, stop or hide content that moves on its own for more than a few seconds, because it distracts and keeps many people from reading in time."
+    },
+    {
+      "q": "Is a puzzle CAPTCHA at checkout an accessibility barrier?",
+      "a": "Yes. WCAG 2.2 criterion 3.3.8 says not to require a cognitive test, like solving a puzzle, without offering an alternative. The fixed store checks out without any puzzle."
+    },
+    {
+      "q": "What does WCAG 2.2 require when an action can only be done by dragging?",
+      "a": "Criterion 2.5.7 asks for a single-pointer alternative, such as plus and minus buttons. In the broken store the quantity could only be changed by dragging."
+    },
+    {
+      "q": "How large should buttons and touch icons be under WCAG 2.2?",
+      "a": "Criterion 2.5.8 generally asks for targets of at least 24 by 24 CSS px or enough spacing between them. In the broken store the social icons were 14 px and packed close together."
+    },
+    {
+      "q": "What happens if my site removes the focus outline with CSS?",
+      "a": "Keyboard users can no longer see where they are, which fails criterion 2.4.7. It is barrier F12 in the demo store, fixed by giving focus a visible style instead of removing it."
+    },
+    {
+      "q": "Why should a bilingual store mark the language of each part of the text?",
+      "a": "So the screen reader pronounces it correctly: the page declares its language (3.1.1) and passages in another language carry their own lang (3.1.2). Otherwise a Spanish paragraph is read with an English voice."
+    },
+    {
+      "q": "Do the product videos in my store need captions?",
+      "a": "Yes, criterion 1.2.2 requires captions for the audio in prerecorded video. The fixed store includes captions in English and Spanish."
+    },
+    {
+      "q": "Why shouldn't the mobile viewport tag block zooming?",
+      "a": "Because it stops people who need it from enlarging text, which conflicts with criterion 1.4.4 on resizing text. It is barrier F32 in the demo store."
+    },
+    {
+      "q": "How should checkout form errors be shown to be accessible?",
+      "a": "Each error should be identified in text and tied to its field (3.3.1), explain how to fix it and not erase what the person already typed."
+    },
+    {
+      "q": "What alt text do product images need?",
+      "a": "An alt that describes the function or the product (1.1.1); purely decorative images are hidden from screen readers. The manual review checks the quality of the alt, not just that it exists."
+    },
+    {
+      "q": "What does the European Accessibility Act say about online stores?",
+      "a": "It applies to B2C e-commerce since June 28, 2025, and only service microenterprises with fewer than 10 employees and €2M are exempt. This is not legal advice; check your case with a lawyer."
+    },
+    {
+      "q": "Does it matter if my store's headings jump from h1 to h4?",
+      "a": "Yes, because screen reader users navigate by headings and a jump like that implies sections that do not exist (1.3.1). Levels should follow the real structure, and empty headings should not be used as spacers."
+    },
+    {
+      "q": "Is a small store safe from accessibility claims just because it is small?",
+      "a": "It is unwise to assume so: per the UsableNet figure cited on the page, about 64% of 2025 US lawsuits targeted companies with under $25M in revenue. For your specific case, ask a lawyer."
+    },
+    {
+      "q": "How do I hire an accessibility audit for my online store?",
+      "a": "Book a 15-minute call from the page. The service audits, fixes and monitors WCAG 2.2 AA on online stores, in English and Spanish."
+    },
+    {
+      "q": "Besides auditing, do you also fix the accessibility problems in my store?",
+      "a": "Yes, the service covers auditing, fixing and monitoring. In the demo case, the fixed store keeps the same design and content and goes from 40 barriers to 0 automated findings."
+    },
+    {
+      "q": "What does a full audit add over the quick one-page check?",
+      "a": "It covers every template and state (menus, cart, checkout, forms), tests with keyboard and screen reader, delivers a prioritized fix list with code and re-tests after fixes."
+    },
+    {
+      "q": "Does zero automated findings mean my site is accessible?",
+      "a": "No. It means the automated rules found nothing; before claiming conformance the manual checklist has to be completed, because many barriers can only be judged by a person."
+    },
+    {
+      "q": "Can I see a sample WCAG audit report before hiring?",
+      "a": "Yes, the page links the report for the broken store and the one for the fixed store, in HTML and PDF, in English and Spanish. Both are for the fictional Casa Tamarindo store."
+    },
+    {
+      "q": "What changed between the store before and after the fixes?",
+      "a": "Same design and content, but with 0 automated findings, full keyboard checkout, captions in English and Spanish and no puzzle CAPTCHA at checkout."
+    },
+    {
+      "q": "Which new criteria does WCAG 2.2 add compared with WCAG 2.1?",
+      "a": "Among others, focus not obscured, dragging alternatives (2.5.7), minimum target size (2.5.8), consistent help (3.2.6) and accessible authentication (3.3.8). Several of them appear among the demo store's barriers."
+    },
+    {
+      "q": "Why doesn't a button built with a div work for keyboard users?",
+      "a": "A div does not receive focus or respond to Enter or Space by default, so it fails criterion 2.1.1. The fix is to use a real button element."
+    },
+    {
+      "q": "What happens when a modal does not move or hold keyboard focus?",
+      "a": "Keyboard and screen reader users end up behind the modal without knowing it opened, which breaks focus order (2.4.3). The custom check flags a leak if focus lands on the page behind."
+    },
+    {
+      "q": "Is an email field without a label a problem even if it has placeholder text?",
+      "a": "Yes, the field needs an accessible name, usually an associated label; placeholder text disappears while typing and screen readers do not always announce it. In the demo it is barrier F09."
     }
   ],
   "/es/": [
@@ -49,6 +225,182 @@
     {
       "q": "¿El informe de la auditoría significa que mi tienda cumple legalmente?",
       "a": "No. El informe documenta hallazgos de conformidad en un momento dado; no es un aval legal ni una promesa de cumplimiento."
+    },
+    {
+      "q": "¿Qué significa que una tienda en línea siga WCAG 2.2 nivel AA?",
+      "a": "WCAG 2.2 son las pautas de accesibilidad web del W3C, y AA es el nivel intermedio que suelen tomar como referencia empresas y normas. Cubre cosas como contraste, uso con teclado, textos alternativos, subtítulos y formularios comprensibles."
+    },
+    {
+      "q": "¿Cuántas barreras de accesibilidad encontró el auditor en la tienda demo?",
+      "a": "Las 40 barreras sembradas a propósito, es decir, el 40 de 40, y tras corregirlas quedaron 0 hallazgos automáticos. Lo midió un script, no es una estimación."
+    },
+    {
+      "q": "¿Cuántos problemas de accesibilidad tenía en total la tienda rota?",
+      "a": "193 instancias de 33 tipos de problema repartidas en 4 páginas y sus estados interactivos, porque una misma barrera se repite en muchos elementos."
+    },
+    {
+      "q": "¿Qué páginas de la tienda Casa Tamarindo revisó la auditoría?",
+      "a": "La de inicio, el listado de productos, la ficha de producto y el pago, cada una también con su menú abierto, su diálogo abierto o su formulario con errores."
+    },
+    {
+      "q": "¿Se puede comprar en la tienda corregida usando solo el teclado?",
+      "a": "Sí, la compra completa funciona solo con teclado en la versión corregida. En la versión rota, por ejemplo, los botones de añadir estaban hechos con div y no respondían al teclado."
+    },
+    {
+      "q": "¿Qué puntuación de accesibilidad de Lighthouse sacaron el caso, la tienda y el informe?",
+      "a": "100 de 100 en los tres: la página del caso, la tienda corregida y el informe. Lighthouse es una señal útil, pero no sustituye la revisión manual."
+    },
+    {
+      "q": "¿Qué herramientas usa por dentro este auditor de accesibilidad?",
+      "a": "Playwright con Chromium para abrir las páginas y sus estados, axe-core 4.14 para las reglas automáticas y 11 comprobaciones propias para lo que axe no prueba."
+    },
+    {
+      "q": "¿Las comprobaciones propias del auditor pueden dar falsos positivos?",
+      "a": "Pueden, porque son heurísticas; por eso cada hallazgo de esas comprobaciones se confirma a mano antes de darlo por bueno."
+    },
+    {
+      "q": "¿Cómo se sabe que la tasa de detección del 100 % no está inflada?",
+      "a": "Cada barrera está marcada en el elemento exacto y la detección cuenta solo si la regla apunta a ese nodo, no si la regla aparece en cualquier parte de la página."
+    },
+    {
+      "q": "¿En qué formato y en qué idiomas llega el informe de accesibilidad?",
+      "a": "En HTML y en PDF, en inglés y en español. Puede ver el informe de ejemplo de la tienda rota y el de la tienda corregida desde la página del caso."
+    },
+    {
+      "q": "¿Qué incluye la lista de revisión manual de 12 puntos?",
+      "a": "Compra solo con teclado, orden y visibilidad del foco, lector de pantalla, zoom y reflow, espaciado de texto, calidad del alt, subtítulos, contenido en español, mensajes de error, parpadeo, tamaño de objetivos táctiles y ayuda en el mismo sitio."
+    },
+    {
+      "q": "¿Con qué lectores de pantalla se prueba la tienda en la revisión manual?",
+      "a": "Con NVDA en Firefox y VoiceOver en Safari, revisando nombres, roles, estados y anuncios de cada control."
+    },
+    {
+      "q": "¿Qué es el reflow y por qué se prueba la tienda con zoom al 400 %?",
+      "a": "Reflow significa que el contenido se reacomoda sin perderse ni obligar a desplazarse en horizontal a 320 px CSS. Se prueba al 200 % y al 400 % porque mucha gente con baja visión navega así."
+    },
+    {
+      "q": "¿Cómo funciona el monitoreo semanal de accesibilidad?",
+      "a": "Se vuelve a auditar el sitio y se compara con la auditoría anterior; si aparecen problemas nuevos, la comparación falla y avisa. En la demo corre cada lunes con GitHub Actions sobre la tienda corregida."
+    },
+    {
+      "q": "¿Qué es el modo prospección del auditor WCAG?",
+      "a": "Una revisión automática y parcial de una sola página, la de inicio, con una visita como un visitante normal: respeta robots.txt, no rastrea ni envía formularios y genera un PDF de 2 páginas. No es una auditoría."
+    },
+    {
+      "q": "¿El auditor detecta si mi tienda tiene instalado un widget overlay de accesibilidad?",
+      "a": "Sí, el modo prospección reconoce overlays conocidos como accessiBe, UserWay, AudioEye o EqualWeb y lo anota en el PDF, recordando que un overlay no hace que un sitio sea conforme con WCAG."
+    },
+    {
+      "q": "¿Puedo usar este auditor para revisar el sitio de otra empresa?",
+      "a": "Solo la tienda demo, sitios propios o sitios con autorización escrita de su dueño. El modo prospección se limita a una visita a la página de inicio."
+    },
+    {
+      "q": "¿El auditor WCAG es de código abierto?",
+      "a": "Sí, el código se publica con licencia MIT, así que puede leerlo y ejecutarlo en sus propios sitios."
+    },
+    {
+      "q": "¿Cómo ejecuto yo mismo el auditor de accesibilidad en mi computadora?",
+      "a": "Instala las dependencias con pip, instala Chromium con Playwright y usa el comando audit con la URL base y un archivo de configuración; después report genera el informe y compare detecta regresiones."
+    },
+    {
+      "q": "¿La tienda demo Casa Tamarindo procesa pagos reales?",
+      "a": "No. No hay pagos reales ni datos de clientes; el formulario de pago existe solo para mostrar barreras como campos sin etiqueta o errores mal asociados."
+    },
+    {
+      "q": "¿Por qué el texto con bajo contraste es un problema de accesibilidad?",
+      "a": "Porque cuesta leerlo con baja visión, con sol en la pantalla o en monitores malos. El criterio 1.4.3 pide en general un contraste de 4,5 a 1 para texto normal y de 3 a 1 para texto grande."
+    },
+    {
+      "q": "¿Por qué un carrusel que rota solo y no se puede pausar incumple WCAG?",
+      "a": "El criterio 2.2.2 pide poder pausar, detener u ocultar el contenido que se mueve solo durante más de unos segundos, porque distrae y no deja leer a tiempo a muchas personas."
+    },
+    {
+      "q": "¿Un CAPTCHA de rompecabezas en el pago es una barrera de accesibilidad?",
+      "a": "Sí. El criterio 3.3.8 de WCAG 2.2 pide no exigir una prueba cognitiva, como resolver un rompecabezas, sin ofrecer una alternativa. La tienda corregida pasa sin rompecabezas."
+    },
+    {
+      "q": "¿Qué pide WCAG 2.2 cuando una acción solo se puede hacer arrastrando?",
+      "a": "El criterio 2.5.7 pide una alternativa con un solo puntero, como botones de más y menos. En la tienda rota la cantidad solo se cambiaba arrastrando."
+    },
+    {
+      "q": "¿Qué tamaño mínimo deben tener los botones e iconos táctiles según WCAG 2.2?",
+      "a": "El criterio 2.5.8 pide en general objetivos de al menos 24 por 24 px CSS o suficiente espacio entre ellos. En la tienda rota los iconos sociales medían 14 px y estaban muy juntos."
+    },
+    {
+      "q": "¿Qué pasa si mi sitio quita el contorno de foco con CSS?",
+      "a": "Quien navega con teclado deja de ver dónde está, y eso incumple el criterio 2.4.7. Es la barrera F12 de la tienda demo y se arregla dando al foco un estilo visible en lugar de eliminarlo."
+    },
+    {
+      "q": "¿Por qué una tienda bilingüe debe marcar el idioma de cada parte del texto?",
+      "a": "Para que el lector de pantalla pronuncie bien: la página declara su idioma (3.1.1) y los fragmentos en otro idioma llevan su propio lang (3.1.2). Si no, un párrafo en español se lee con voz inglesa."
+    },
+    {
+      "q": "¿Necesitan subtítulos los videos de producto de mi tienda?",
+      "a": "Sí, el criterio 1.2.2 pide subtítulos para el audio de los videos grabados. La tienda corregida trae subtítulos en inglés y en español."
+    },
+    {
+      "q": "¿Por qué no se debe bloquear el zoom en la etiqueta viewport del móvil?",
+      "a": "Porque impide ampliar el texto a quien lo necesita, y eso choca con el criterio 1.4.4 de cambio de tamaño del texto. Es la barrera F32 de la tienda demo."
+    },
+    {
+      "q": "¿Cómo deben mostrarse los errores del formulario de pago para ser accesibles?",
+      "a": "Cada error debe identificarse en texto y quedar asociado a su campo (3.3.1), explicar cómo corregirlo y no borrar lo que la persona ya escribió."
+    },
+    {
+      "q": "¿Qué texto alternativo necesitan las imágenes de productos?",
+      "a": "Un alt que describa la función o el producto (1.1.1); las imágenes solo decorativas se ocultan a los lectores de pantalla. La revisión manual comprueba la calidad del alt, no solo que exista."
+    },
+    {
+      "q": "¿Qué dice la Ley Europea de Accesibilidad sobre las tiendas en línea?",
+      "a": "Aplica al comercio electrónico B2C desde el 28 de junio de 2025, y solo se eximen las microempresas de servicios con menos de 10 empleados y €2M. Esto no es asesoría legal; consulte su caso con un abogado."
+    },
+    {
+      "q": "¿Importa que los encabezados de mi tienda salten de h1 a h4?",
+      "a": "Sí, porque quien usa lector de pantalla navega por encabezados y un salto así sugiere secciones que no existen (1.3.1). Los niveles deben seguir la estructura real, y no se usan encabezados vacíos como espaciadores."
+    },
+    {
+      "q": "¿Una tienda pequeña está a salvo de reclamos de accesibilidad por ser pequeña?",
+      "a": "No conviene asumirlo: según la cifra de UsableNet que cita la página, cerca del 64 % de las demandas de 2025 en EE. UU. fueron contra empresas con menos de $25M de facturación. Para su caso concreto, consulte a un abogado."
+    },
+    {
+      "q": "¿Cómo contrato una auditoría de accesibilidad para mi tienda en línea?",
+      "a": "Agendando una llamada de 15 minutos desde la página. El servicio audita, corrige y monitorea WCAG 2.2 AA en tiendas en línea, en inglés y en español."
+    },
+    {
+      "q": "¿Además de auditar, también corriges los problemas de accesibilidad de mi tienda?",
+      "a": "Sí, el servicio cubre auditar, corregir y monitorear. En el caso demo, la tienda corregida mantiene el mismo diseño y contenido y pasa de 40 barreras a 0 hallazgos automáticos."
+    },
+    {
+      "q": "¿Qué añade una auditoría completa frente a la revisión rápida de una página?",
+      "a": "Revisa cada plantilla y estado (menús, carrito, pago, formularios), prueba con teclado y lector de pantalla, entrega una lista priorizada de arreglos con código y vuelve a probar tras corregir."
+    },
+    {
+      "q": "¿Cero hallazgos automáticos significa que mi sitio ya es accesible?",
+      "a": "No. Significa que las reglas automáticas no encontraron nada; antes de declarar conformidad hay que completar la lista de revisión manual, porque muchas barreras solo las juzga una persona."
+    },
+    {
+      "q": "¿Puedo ver un informe de auditoría WCAG de ejemplo antes de contratar?",
+      "a": "Sí, la página enlaza el informe de la tienda rota y el de la corregida, en HTML y PDF, en inglés y español. Son de la tienda ficticia Casa Tamarindo."
+    },
+    {
+      "q": "¿Qué cambió entre la tienda antes y después de la corrección?",
+      "a": "Mismo diseño y contenido, pero con 0 hallazgos automáticos, compra completa con teclado, subtítulos en inglés y español y sin rompecabezas CAPTCHA en el pago."
+    },
+    {
+      "q": "¿Qué criterios nuevos trae WCAG 2.2 frente a WCAG 2.1?",
+      "a": "Entre otros, foco no tapado, alternativa al arrastre (2.5.7), tamaño mínimo de objetivo (2.5.8), ayuda consistente (3.2.6) y autenticación accesible (3.3.8). Varios aparecen entre las barreras de la tienda demo."
+    },
+    {
+      "q": "¿Por qué un botón hecho con div no funciona para usuarios de teclado?",
+      "a": "Un div no recibe foco ni responde a Enter o Espacio por defecto, así que incumple el criterio 2.1.1. Se arregla usando un elemento button real."
+    },
+    {
+      "q": "¿Qué pasa cuando un modal no mueve ni retiene el foco del teclado?",
+      "a": "Quien usa teclado o lector de pantalla queda detrás del modal sin saber que se abrió, lo que rompe el orden del foco (2.4.3). La comprobación propia marca fuga si el foco cae en la página de detrás."
+    },
+    {
+      "q": "¿Un campo de correo sin etiqueta es un problema aunque tenga texto de ejemplo?",
+      "a": "Sí, el campo necesita un nombre accesible, normalmente un label asociado; el texto de ejemplo desaparece al escribir y no siempre lo anuncian los lectores de pantalla. En la demo es la barrera F09."
     }
   ]
 }
