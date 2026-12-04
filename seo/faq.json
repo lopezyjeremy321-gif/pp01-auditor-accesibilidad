@@ -1,0 +1,54 @@
+{
+  "/": [
+    {
+      "q": "What does this WCAG auditor check beyond what axe-core finds?",
+      "a": "Eleven custom checks: focus visibility, focus in dialogs, moving content, captions, language of parts, dragging and cognitive tests. It also opens menus, dialogs and forms with errors, because many barriers only exist in those states."
+    },
+    {
+      "q": "Will an automated accessibility audit find every barrier on my real online store?",
+      "a": "No. On real sites automated tools find only part of the problems; the 100% here is a best case because I seeded the barriers and built the detector. That is why every audit includes a 12-point manual checklist and a screen reader pass."
+    },
+    {
+      "q": "What do I get for each accessibility issue the audit finds on my store?",
+      "a": "A screenshot, the failing HTML, the WCAG criterion and a code fix, in English and Spanish. A weekly re-audit can then flag regressions."
+    },
+    {
+      "q": "Is Casa Tamarindo a real store or a client?",
+      "a": "No. Casa Tamarindo is a fictional Dominican crafts store built for this case study, and no real customer data was used."
+    },
+    {
+      "q": "Can an accessibility overlay widget fix my store instead of an audit?",
+      "a": "No, overlays are not a fix. The FTC fined accessiBe $1M in 2025 for claiming its overlay made sites WCAG compliant."
+    },
+    {
+      "q": "Does the audit report mean my store is legally compliant?",
+      "a": "No. The report documents conformance findings at a point in time; it is not a legal sign-off or a promise of compliance."
+    }
+  ],
+  "/es/": [
+    {
+      "q": "¿Qué revisa este auditor WCAG además de lo que encuentra axe-core?",
+      "a": "Once comprobaciones propias: visibilidad del foco, foco en diálogos, contenido en movimiento, subtítulos, idioma de partes, arrastre y pruebas cognitivas. También abre menús, diálogos y formularios con errores, porque muchas barreras solo existen en esos estados."
+    },
+    {
+      "q": "¿Una auditoría automática de accesibilidad encuentra todas las barreras de mi tienda real?",
+      "a": "No. En sitios reales las herramientas automáticas encuentran solo una parte; el 100 % de aquí es el mejor caso porque sembré las barreras y construí el detector. Por eso cada auditoría incluye una lista de revisión manual de 12 puntos y una pasada con lector de pantalla."
+    },
+    {
+      "q": "¿Qué recibo por cada problema de accesibilidad que encuentra la auditoría en mi tienda?",
+      "a": "Una captura, el HTML que falla, el criterio WCAG y un arreglo de código, en español e inglés. Después, una reauditoría semanal puede señalar regresiones."
+    },
+    {
+      "q": "¿Casa Tamarindo es una tienda real o un cliente?",
+      "a": "No. Casa Tamarindo es una tienda de artesanía dominicana ficticia creada para este caso, y no se usaron datos de clientes reales."
+    },
+    {
+      "q": "¿Un widget de accesibilidad tipo overlay puede arreglar mi tienda en vez de una auditoría?",
+      "a": "No, los overlays no son un arreglo. La FTC multó a accessiBe con 1 millón de dólares en 2025 por decir que su overlay hacía los sitios conformes con WCAG."
+    },
+    {
+      "q": "¿El informe de la auditoría significa que mi tienda cumple legalmente?",
+      "a": "No. El informe documenta hallazgos de conformidad en un momento dado; no es un aval legal ni una promesa de cumplimiento."
+    }
+  ]
+}

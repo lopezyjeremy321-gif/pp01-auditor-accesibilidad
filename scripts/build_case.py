@@ -50,7 +50,7 @@ T = {
         "why": "Why store owners care", "why_items": [
             ("UsableNet counted 5,114 digital accessibility lawsuits in the US in 2025, about 64% against companies under $25M in revenue.", "https://info.usablenet.com/2025-year-end-digital-accessibility-lawsuit-report-plain-text"),
             ("The European Accessibility Act applies since 28 June 2025 to B2C e-commerce; only micro-enterprises providing services (under 10 staff and €2M) are exempt.", "https://eur-lex.europa.eu/eli/dir/2019/882/oj"),
-            ("The FTC fined accessiBe $1M in 2025 for claiming its overlay made sites WCAG compliant. Overlays are not a fix.", "https://ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million")],
+            ("The FTC fined accessiBe $1M in 2025 for claiming its overlay made sites WCAG compliant. Overlays are not a fix.", "https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million")],
         "how": "How the auditor works", "steps": [
             ("Crawl pages and states", "Playwright opens each page, then the menu, the dialog and the form with errors, because many barriers only exist in those states."),
             ("axe-core + 11 custom checks", "axe-core covers the rule-based part; custom checks cover focus visibility, focus in dialogs, moving content, captions, language of parts, dragging and cognitive tests."),
@@ -77,7 +77,7 @@ T = {
         "why": "Por qué le importa al dueño de la tienda", "why_items": [
             ("UsableNet contó 5.114 demandas de accesibilidad digital en EE. UU. en 2025; cerca del 64 % contra empresas con menos de $25M de facturación.", "https://info.usablenet.com/2025-year-end-digital-accessibility-lawsuit-report-plain-text"),
             ("La Ley Europea de Accesibilidad aplica desde el 28 de junio de 2025 al comercio electrónico B2C; solo se eximen las microempresas que prestan servicios (menos de 10 empleados y €2M).", "https://eur-lex.europa.eu/eli/dir/2019/882/oj"),
-            ("La FTC multó a accesiBe con $1M en 2025 por decir que su overlay hacía cumplir WCAG. Los overlays no son la solución.", "https://ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million")],
+            ("La FTC multó a accesiBe con $1M en 2025 por decir que su overlay hacía cumplir WCAG. Los overlays no son la solución.", "https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million")],
         "how": "Cómo funciona el auditor", "steps": [
             ("Recorre páginas y estados", "Playwright abre cada página y luego el menú, el diálogo y el formulario con errores, porque muchas barreras solo existen en esos estados."),
             ("axe-core + 11 comprobaciones propias", "axe-core cubre la parte basada en reglas; las comprobaciones propias cubren foco visible, foco en diálogos, movimiento, subtítulos, idioma de fragmentos, arrastre y pruebas cognitivas."),
@@ -129,7 +129,7 @@ def page(lang, res, det):
 </div></section>
 <section aria-labelledby="why"><h2 id="why">{t['why']}</h2><ul>{why}</ul></section>
 <section aria-labelledby="how"><h2 id="how">{t['how']}</h2><ol class="steps">{steps}</ol></section>
-<section aria-labelledby="tbl"><h2 id="tbl">{t['table']}</h2><div class="table-wrap"><table><thead><tr><th scope="col">{t['c_id']}</th><th scope="col">{t['c_wcag']}</th><th scope="col">{t['c_desc']}</th><th scope="col">{t['c_page']}</th><th scope="col">{t['c_det']}</th></tr></thead><tbody>{rows}</tbody></table></div></section>
+<section aria-labelledby="tbl"><h2 id="tbl">{t['table']}</h2><div class="table-wrap" tabindex="0" role="region" aria-label="{t['table']} · {'tabla desplazable' if lang == 'es' else 'scrollable table'}"><table><thead><tr><th scope="col">{t['c_id']}</th><th scope="col">{t['c_wcag']}</th><th scope="col">{t['c_desc']}</th><th scope="col">{t['c_page']}</th><th scope="col">{t['c_det']}</th></tr></thead><tbody>{rows}</tbody></table></div></section>
 <section aria-labelledby="lim"><h2 id="lim">{t['limits']}</h2><p>{escape(t['limits_txt'])}</p><p class="disclaimer">{DISCLAIMER_EN}{'<br><span lang="es">' + DISCLAIMER_ES + '</span>' if lang == 'es' else ''}</p></section>
 <section aria-labelledby="cta"><h2 id="cta">{t['cta_h']}</h2><p>{t['cta_t']}</p><p><a class="btn" href="{CAL}">{t['cta']}</a></p></section>
 </main><footer class="wrap"><p>{t['foot']}</p><p>Jeremy López · Jeiperd Solutions</p></footer></body></html>"""
