@@ -1,11 +1,11 @@
 {
   "/": {
-    "title": "WCAG 2.2 audit tool case study: 40 of 40 barriers found",
-    "description": "Case study: an automated and manual WCAG 2.2 AA audit tool (Playwright, axe-core) tested on a demo store with 40 seeded barriers. Before/after stores."
+    "title": "WCAG 2.2 audit tool for online stores | Jeiperd",
+    "description": "Case study: a WCAG 2.2 AA audit tool (Playwright, axe-core) found 40 of 40 seeded barriers in a demo store. See before and after. Book a 15-min call."
   },
   "/es/": {
-    "title": "Herramienta de auditoría WCAG 2.2: caso con 40 barreras",
-    "description": "Caso de estudio: auditoría WCAG 2.2 AA automática y manual (Playwright y axe-core) en una tienda demo con 40 barreras sembradas. Tienda antes y después."
+    "title": "Auditor WCAG 2.2 para tiendas en línea | Jeiperd",
+    "description": "Caso: un auditor WCAG 2.2 AA (Playwright y axe-core) halló 40 de 40 barreras sembradas en una tienda demo. Mira el antes y el después. Agenda 15 min."
   },
   "/antes/guia.html": {
     "title": "Size guide, broken demo store (before) · WCAG case study",

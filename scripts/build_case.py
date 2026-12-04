@@ -36,14 +36,14 @@ ES_DESC = {
 
 T = {
     "en": {
-        "title": "WCAG 2.2 audit & remediation: 40 barriers found and fixed",
-        "desc": "Case study: an automated + manual WCAG 2.2 AA audit of a demo store with 40 seeded barriers. Before/after stores, bilingual reports, keyboard-only checkout test.",
-        "skip": "Skip to content", "other": "Español", "theme": "Dark / light", "kicker": "Accessibility · case study · demo data",
-        "h1": "40 barriers in. <span class=\"mark\">{found} found.</span> {after} left.",
+        "title": "WCAG 2.2 audit tool for online stores | Jeiperd",
+        "desc": "Case study: a WCAG 2.2 AA audit tool (Playwright, axe-core) found 40 of 40 seeded barriers in a demo store. See before and after. Book a 15-min call.",
+        "skip": "Skip to content", "other": "Español", "theme": "Dark / light",
+        "h1": "WCAG 2.2 audit tool for online stores: <span class=\"mark\">{found} of 40 barriers found</span>",
         "lede": "I built a fictional Dominican crafts store, broke it in 40 realistic ways, then built the tool that finds the barriers and the fixed version that passes. Everything below was measured by a script, not estimated.",
         "s1": "seeded barriers detected", "s2": "detection rate", "s3": "issues left after the fix", "s4": "keyboard-only checkout",
         "pass": "passes", "fail": "fails",
-        "before": "Before", "after": "After", "before_t": "The broken store", "after_t": "The fixed store",
+        "before": "Before", "after": "After", "before_t": "Before: the broken store", "after_t": "After: the fixed store",
         "before_d": "{bi} instances of {br} issue types across 4 pages and their interactive states. Try buying a vase with only the Tab key.",
         "after_d": "Same design, same content. {ai} automated findings, full purchase with the keyboard, captions in EN and ES, no CAPTCHA puzzle.",
         "open_store": "Open the store", "report_en": "Report (EN)", "report_es": "Informe (ES)", "pdf": "PDF",
@@ -63,14 +63,14 @@ T = {
         "foot": "Casa Tamarindo is a fictional store. No real customer data was used.",
     },
     "es": {
-        "title": "Auditoría y corrección WCAG 2.2: 40 barreras encontradas y resueltas",
-        "desc": "Caso de estudio: auditoría WCAG 2.2 AA automática + manual de una tienda demo con 40 barreras sembradas. Tienda antes/después, informes bilingües y prueba de compra solo con teclado.",
-        "skip": "Saltar al contenido", "other": "English", "theme": "Oscuro / claro", "kicker": "Accesibilidad · caso de estudio · datos demo",
-        "h1": "40 barreras dentro. <span class=\"mark\">{found} encontradas.</span> Quedan {after}.",
-        "lede": "Construí una tienda ficticia de artesanía dominicana, la rompí de 40 formas reales y después construí la herramienta que encuentra las barreras y la versión corregida que pasa. Todo lo de abajo lo midió un script; nada es estimado.",
+        "title": "Auditor WCAG 2.2 para tiendas en línea | Jeiperd",
+        "desc": "Caso: un auditor WCAG 2.2 AA (Playwright y axe-core) halló 40 de 40 barreras sembradas en una tienda demo. Mira el antes y el después. Agenda 15 min.",
+        "skip": "Saltar al contenido", "other": "English", "theme": "Oscuro / claro",
+        "h1": "Auditor WCAG 2.2 para tiendas en línea: <span class=\"mark\">{found} de 40 barreras encontradas</span>",
+        "lede": "Construí una tienda ficticia de artesanía dominicana, la rompí de 40 formas realistas y después construí la herramienta que encuentra las barreras y la versión corregida que pasa. Todo lo de abajo lo midió un script; nada es estimado.",
         "s1": "barreras sembradas detectadas", "s2": "tasa de detección", "s3": "problemas tras corregir", "s4": "compra solo con teclado",
         "pass": "funciona", "fail": "falla",
-        "before": "Antes", "after": "Después", "before_t": "La tienda rota", "after_t": "La tienda corregida",
+        "before": "Antes", "after": "Después", "before_t": "Antes: la tienda rota", "after_t": "Después: la tienda corregida",
         "before_d": "{bi} instancias de {br} tipos de problema en 4 páginas y sus estados interactivos. Intenta comprar un jarrón solo con la tecla Tab.",
         "after_d": "Mismo diseño y contenido. {ai} hallazgos automáticos, compra completa con teclado, subtítulos en EN y ES, sin rompecabezas CAPTCHA.",
         "open_store": "Abrir la tienda", "report_en": "Report (EN)", "report_es": "Informe (ES)", "pdf": "PDF",
@@ -120,12 +120,12 @@ def page(lang, res, det):
 <body><a class="skip" href="#main">{t['skip']}</a>
 <div class="wrap"><header class="top"><a class="brand" href="{rel or './'}">WCAG Auditor</a><nav aria-label="Site"><a class="chip" href="{'/' if lang == 'es' else '/es/'}" lang="{'en' if lang == 'es' else 'es'}">{t['other']}</a><button class="theme-btn" id="theme" type="button">{t['theme']}</button></nav></header></div>
 <main id="main" class="wrap">
-<div class="hero"><p class="kicker">{t['kicker']}</p><h1>{t['h1'].format(found=found, after=after)}</h1><p class="lede">{escape(t['lede'])}</p></div>
+<div class="hero"><h1>{t['h1'].format(found=found, after=after)}</h1><p class="lede">{escape(t['lede'])}</p></div>
 <div class="score" role="group" aria-label="Results"><div><div class="n">{found}/40</div><div class="l">{t['s1']}</div></div><div><div class="n">{res['detection_rate']:.0%}</div><div class="l">{t['s2']}</div></div>
 <div class="hl"><div class="n">{after}</div><div class="l">{t['s3']}</div></div><div><div class="n">{'✓' if kb else '✗'}</div><div class="l">{t['s4']}: {t['pass'] if kb else t['fail']}</div></div></div>
 <section aria-labelledby="ba" class="first"><h2 id="ba" class="visually-hidden">{t['before']} / {t['after']}</h2><div class="split">
-<div class="panel before"><p class="tag">{t['before']}</p><h3>{t['before_t']}</h3><p>{t['before_d'].format(bi=res['before']['instances'], br=res['before']['rules'])}</p><div class="actions"><a class="btn" href="{rel}antes/">{t['open_store']}</a>{rep('antes')}</div></div>
-<div class="panel after"><p class="tag">{t['after']}</p><h3>{t['after_t']}</h3><p>{t['after_d'].format(ai=after)}</p><div class="actions"><a class="btn" href="{rel}despues/">{t['open_store']}</a>{rep('despues')}</div></div>
+<div class="panel before"><h3>{t['before_t']}</h3><p>{t['before_d'].format(bi=res['before']['instances'], br=res['before']['rules'])}</p><div class="actions"><a class="btn ghost" href="{rel}antes/">{t['open_store']}</a>{rep('antes')}</div></div>
+<div class="panel after"><h3>{t['after_t']}</h3><p>{t['after_d'].format(ai=after)}</p><div class="actions"><a class="btn ghost" href="{rel}despues/">{t['open_store']}</a>{rep('despues')}</div></div>
 </div></section>
 <section aria-labelledby="why"><h2 id="why">{t['why']}</h2><ul>{why}</ul></section>
 <section aria-labelledby="how"><h2 id="how">{t['how']}</h2><ol class="steps">{steps}</ol></section>
